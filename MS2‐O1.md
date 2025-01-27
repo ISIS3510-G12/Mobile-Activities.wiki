@@ -1,4 +1,6 @@
-# Method 1: What? How? Why? Who?
+# 1. Selected problems
 
-
-# Method 2: Journey Map
+* University gastronomic offer
+* University marketplace/ bartering app
+* Campus interactive map application
+* Los Andes Parking App
