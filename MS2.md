@@ -20,7 +20,8 @@
 |------------|------|
 | Samuel Hernandez | [Campus Map Interview](https://github.com/ISIS3510-G12/Mobile-Activities/blob/main/MS2-AudioFiles/interview%20map.mp3) |
 | Juan David Rios| [Campus Map Interview](https://github.com/ISIS3510-G12/Mobile-Activities/blob/main/MS2-AudioFiles/interview%20map%20interactive.mp3)|
-| Laura Carretero| [University Marketplace Interview](https://github.com/ISIS3510-G12/Mobile-Activities/blob/main/MS2-AudioFiles/University_marketplace.mp3)|
+| Laura Carretero|
+[University_Marketplace.md](https://github.com/user-attachments/files/18626008/University_Marketplace.md)|
 
 # 4. Insights
 
