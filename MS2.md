@@ -21,9 +21,13 @@
 | Juan David Rios| [Campus Map Interview](https://github.com/ISIS3510-G12/Mobile-Activities/blob/main/MS2-AudioFiles/interview%20map%20interactive.mp3)|
 | Laura Carretero| [University Marketplace Interview](https://github.com/ISIS3510-G12/Mobile-Activities/blob/main/MS2-AudioFiles/University_marketplace.mp3)|
 
-
-
 # 4. Insights
+
+| Member | Situation | What? | How? | Why? | Who? |
+|--------|-----------|-------|------|------|------|
+| Samuel Hernandez | Campus interactive map application |       |      |      |      |
+| Juan David Rios  | Campus interactive map application |       |      |      |      |
+| Laura Carretero  | University marketplace             |       |      |      |      |
 
 # 5. Journey Maps
 
