@@ -11,7 +11,7 @@
 |------------|------|
 | Samuel Hernandez | |
 |Luis Castelblanco | [Plantilla de Entrevista.docx](https://github.com/user-attachments/files/18618292/Plantilla.de.Entrevista.docx)|
-| Laura Carretero| |
+| Laura Carretero| [University_Marketplace.docx](https://github.com/user-attachments/files/18625740/University_Marketplace.docx)|
 
 
 # 3. Interview summary and complete audios
