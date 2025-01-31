@@ -15,7 +15,7 @@
 
 | Name     | Link |
 |------------|------|
-| Samuel Hernandez | https://github.com/ISIS3510-G12/Mobile-Activities/blob/main/MS2-AudioFiles/interview%20map.mp3 |
+| Samuel Hernandez | [Campus Map Interview](https://github.com/ISIS3510-G12/Mobile-Activities/blob/main/MS2-AudioFiles/interview%20map.mp3) |
 
 
 
