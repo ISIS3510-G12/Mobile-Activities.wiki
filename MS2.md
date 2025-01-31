@@ -18,6 +18,7 @@
 | Name     | Link |
 |------------|------|
 | Samuel Hernandez | [Campus Map Interview](https://github.com/ISIS3510-G12/Mobile-Activities/blob/main/MS2-AudioFiles/interview%20map.mp3) |
+| Juan David Rios| [Campus Map Interview](https://github.com/ISIS3510-G12/Mobile-Activities/blob/main/MS2-AudioFiles/interview%20map%20interactive.mp3)|
 
 
 
