@@ -9,7 +9,7 @@
 
 | Name     | Link |
 |------------|------|
-| Samuel Hernandez | |
+| Samuel Hernandez | [Interview Structure](https://github.com/user-attachments/assets/aca98aff-ceb6-46cb-962a-55eca2e2efb6)|
 |Luis Castelblanco | [Plantilla de Entrevista.docx](https://github.com/user-attachments/files/18618292/Plantilla.de.Entrevista.docx)|
 | Laura Carretero| [University_Marketplace.docx](https://github.com/user-attachments/files/18625740/University_Marketplace.docx)|
 
