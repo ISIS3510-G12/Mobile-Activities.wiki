@@ -10,6 +10,8 @@
 | Name     | Link |
 |------------|------|
 | Samuel Hernandez | |
+|Luis Castelblanco | [Plantilla de Entrevista.docx](https://github.com/user-attachments/files/18618292/Plantilla.de.Entrevista.docx)|
+
 
 # 3. Interview summary and complete audios
 
