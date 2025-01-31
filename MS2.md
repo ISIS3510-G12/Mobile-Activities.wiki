@@ -13,6 +13,16 @@
 |Luis Castelblanco | [Plantilla de Entrevista.docx](https://github.com/user-attachments/files/18618292/Plantilla.de.Entrevista.docx)|
 | Laura Carretero||
 
+Juan David Rios
+
+| Question                                                                | Purpose                                                      |
+|-------------------------------------------------------------------------------------|--------------------------------------------------------------|
+| Do you remember your first day at university? How was your experience moving around the buildings? | To understand the common challenges that newcomers face when navigating the campus, so we can address those in the map application. |
+| If you had to help a new student orient themselves on campus, what would you recommend? | To gather useful tips and advice from students on how to help newcomers navigate the campus. This can inform features or content to add to the map. |
+| Would you use an interactive map on your phone to navigate within the campus?        | To gauge whether students would find a digital tool, like a campus map, helpful for getting around and if they would actively use it. |
+| What kind of information would you like an interactive campus map to have? (e.g., building locations, cafeterias, restrooms, routes, etc.) | To determine the key features that would make the map most useful, such as finding essential places like cafeterias, restrooms, or study spots. |
+| Do you stay informed about university events?                                       | To understand whether students currently keep track of university events and if they would find this information useful in an interactive map. |
+| Would you like this information to be included in the interactive map?              | To assess if integrating event information into the map would make the application more valuable for students, making it a one-stop solution for both navigation and activities. |
 
 
 # 3. Interview summary and complete audios
