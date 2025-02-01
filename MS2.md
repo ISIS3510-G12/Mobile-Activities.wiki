@@ -109,7 +109,7 @@ Is there anything else you consider important about how to find your way around 
 
 ### Campus interactive map application
 
-![image](https://github.com/user-attachments/assets/0376a0bc-7b27-4fc4-8db3-53a0122af60f)
+![image](https://github.com/user-attachments/assets/4cb46c24-132c-4141-922e-22aec7d36f4f)
 
 # 6. Brainstorming
 
