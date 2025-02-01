@@ -7,9 +7,30 @@
 
 # 2. Interview Structure
 
-| Name     | Link |
-|------------|------|
-|Luis Castelblanco | [Plantilla de Entrevista.docx](https://github.com/user-attachments/files/18618292/Plantilla.de.Entrevista.docx)|
+Luis Castelblanco
+
+| Question | Purpose |
+|----------|-----------|
+| How often do you eat out during the week? | To understand consumption patterns and how frequently potential users would use the application. |
+| How do you usually discover new places to eat? | To identify current discovery methods and which channels are most effective for users. |
+| What factors do you consider when choosing a new place to eat? | To determine the most important criteria that the application should highlight in restaurant listings. |
+| Do you have any way to organize or remember places you like? | To understand how users manage their preferences and what organizational features would be useful. |
+| What difficulties do you encounter when looking for new places to eat near the university? | To identify the main problems that the application should solve. |
+| Have you had bad experiences due to lack of information about an establishment? | To identify what critical information should be available to avoid negative experiences. |
+| What information would you like to have before visiting a new place? | To determine what data is most valuable for users in their decision making. |
+| How important is it for you to know other diners' opinions? | To evaluate the importance of reviews and user-generated content. |
+| Do you use any applications to find places to eat? | To understand familiarity with similar solutions and current competition. |
+| What do you like and dislike about these applications? | To identify successful features and pain points in existing solutions. |
+| Do you share your experiences on social media or review applications? | To assess users' willingness to contribute content. |
+| What device do you prefer to use when looking for restaurant information? | To determine development priorities in terms of platforms. |
+| If you could create an ideal application for discovering places to eat, what features would it have? | To gather feature ideas directly from potential users. |
+| What type of information would be essential for you? | To identify the minimum viable content that the application must have. |
+| How important would it be to see menus, prices, photos, reviews, make reservations and receive notifications? | To prioritize the development of specific features based on their importance. |
+| What would motivate you to share your opinions about the places you visit? | To design effective user-generated content strategies. |
+| What kind of rewards would you like to receive for contributing reviews? | To develop an incentive system that encourages active participation. |
+| Would you be interested in connecting with other users who share your culinary tastes? | To evaluate the potential for social features in the application. |
+| Is there anything else you'd like to share about this topic? | To capture additional insights not covered by previous questions. |
+| Would you be interested in participating in testing an application that solves these problems? | To identify potential users for beta testing and application validation. |
 
 ### Juan David Rios
 
