@@ -137,7 +137,8 @@ Is there anything else you consider important about how to find your way around 
 ![image](https://github.com/user-attachments/assets/4cb46c24-132c-4141-922e-22aec7d36f4f)
 
 ### Marketplace application
-![image](https://github.com/user-attachments/assets/3d297658-4007-42cd-85ce-b922dad72504)
+![image](https://github.com/user-attachments/assets/c0515bfe-5c72-4d93-b19f-e0c17baf9aae)
+
 
 # 6. Brainstorming
 
