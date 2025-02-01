@@ -62,6 +62,18 @@ Is there anything else you consider important about how to find your way around 
 | How do you feel about the possibility of bartering materials instead of buying or selling them? | To understand if students would be interested in a barter system as a cost-effective alternative. |
 | Would you find it helpful if this marketplace also included tutoring services or summarized study guides? | To assess whether students see value in integrating academic support services alongside material exchanges. |
 
+### Camilo Daza
+
+| Question | Purpose |
+|----------|---------|
+| How would you describe your current experience with parking at the University?| To understand the interviewee's experience and identify the main challenges and frustrations encountered when searching for parking|
+| What do you normally do when the university parking is full?| To explore the interviewee's alternative actions when the campus parking lot is full|
+| If you could see real-time availability before arriving, do you think it would change your experience? | To evaluate the impact that having real-time parking availability information might have on the person’s overall experience. |
+| And what if you could also reserve a space in advance? | To assess the potential value and appeal of a reservation feature |
+| Now, regarding nearby private parking lots, would you like the app to include information about them? | To determine the importance of providing alternative parking options outside the campus during high-demand periods |
+| Some comments suggest that private parking lot owners might not want to share their information. Do you think that would be a problem? | To identify potential challenges related to third-party participation and the reliability of data from private parking lots |
+
+
 
 # 3. Interview summary and complete audios
 
