@@ -13,7 +13,7 @@
 |Luis Castelblanco | [Plantilla de Entrevista.docx](https://github.com/user-attachments/files/18618292/Plantilla.de.Entrevista.docx)|
 | Laura Carretero||
 
-Juan David Rios
+### Juan David Rios
 
 | Question                                                                | Purpose                                                      |
 |-------------------------------------------------------------------------------------|--------------------------------------------------------------|
@@ -24,7 +24,8 @@ Juan David Rios
 | Do you stay informed about university events?                                       | To understand whether students currently keep track of university events and if they would find this information useful in an interactive map. |
 | Would you like this information to be included in the interactive map?              | To assess if integrating event information into the map would make the application more valuable for students, making it a one-stop solution for both navigation and activities. |
 
-Laura Julieth Carretero
+### Laura Julieth Carretero
+
 | Question | Purpose |
 |----------|---------|
 | What do you do with your academic materials after finishing a course? | To understand the fate of academic materials once the course is completed. |
