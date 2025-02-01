@@ -107,6 +107,10 @@ Is there anything else you consider important about how to find your way around 
 
 # 5. Journey Maps
 
+### Campus interactive map application
+
+![image](https://github.com/user-attachments/assets/0376a0bc-7b27-4fc4-8db3-53a0122af60f)
+
 # 6. Brainstorming
 
 # 7. Prototype
