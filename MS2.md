@@ -117,7 +117,7 @@ Is there anything else you consider important about how to find your way around 
 
 # 6. Brainstorming
 
-![image](https://github.com/user-attachments/assets/f2cbf408-3fe7-40ae-b627-1ad14c9f110f)
+
 
 
 # 7. Prototype
