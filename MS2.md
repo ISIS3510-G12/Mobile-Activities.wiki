@@ -33,6 +33,25 @@
 | How do you feel when you have to spend a lot of money on materials you will only use once? | To identify the interviewee’s emotions regarding the cost of academic materials. |
 | Have you had to make any sacrifices because you couldn't afford certain materials? | To explore whether the interviewee has had to make sacrifices or seek alternatives due to costs. |
 
+## Samuel Hernandez
+
+
+Question | Purpose
+-- | --
+What is your name? | To establish a friendly zone and confirm the identity
+Are you currently studying at Andes University? | To verify that the interviewee is part of the community
+Could you tell me about how your first days were here on campus? | To know about the interviewee's potential challenges, especially getting lost
+How do you normally find out about events or activities taking place at the university? | To identify current methods to discover campus events
+Do you usually attend these types of events? | If the interviewee usually attends these events, I could ask him about them
+Have you ever missed an event you would have liked to attend because you didn’t find out in time? | To see if poor communication or lack of timely updates is a real issue
+Have you noticed or are you interested in the monuments, statues, or historical points on campus? | If the interviewee has an interest, I could ask him about them
+Would you like to know more about the history or interesting facts related to these places? | To assess whether the interviewee values additional context or trivia about the campus
+If there was an easy way to find where the buildings are and how to get to them quickly. Would you find it useful? | To know if there’s a real need for a navigation or mapping solution on campus
+Would it be convenient for you to receive notifications or alerts about all kinds of upcoming events? | To know if there’s a real need for a better way to find out about events
+If there was an application that combined an interactive campus map, information about events, etc., would you be willing to install it? | To confirm how open the interviewee is to installing a dedicated app on their personal device
+Is there anything else you consider important about how to find your way around or stay informed at the university? | To give the interviewee an opportunity to share additional insights, feedback, or concerns
+
+
 # 3. Interview summary and complete audios
 
 | Name     | Link |
