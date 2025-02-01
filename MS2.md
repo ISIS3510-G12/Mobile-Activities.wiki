@@ -32,7 +32,7 @@
 | How do you feel when you have to spend a lot of money on materials you will only use once? | To identify the interviewee’s emotions regarding the cost of academic materials. |
 | Have you had to make any sacrifices because you couldn't afford certain materials? | To explore whether the interviewee has had to make sacrifices or seek alternatives due to costs. |
 
-## Samuel Hernandez
+### Samuel Hernandez
 
 
 Question | Purpose
