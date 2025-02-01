@@ -97,6 +97,8 @@ Is there anything else you consider important about how to find your way around 
 
 # 3. Interview summary and complete audios
 
+Most relevant audio segments from each interview: [Interview Highlights](https://github.com/ISIS3510-G12/Mobile-Activities/blob/main/MS2-AudioFiles/Interview_Highlights.mp3)
+
 | Name     | Link |
 |------------|------|
 | Samuel Hernandez | [Campus Map Interview](https://github.com/ISIS3510-G12/Mobile-Activities/blob/main/MS2-AudioFiles/interview%20map.mp3) |
