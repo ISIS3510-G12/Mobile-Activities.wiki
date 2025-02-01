@@ -169,6 +169,8 @@ To prioritize solutions, a post-it voting method was used, where each participan
 
 Ultimately, the group chose to develop the interactive campus map application, as it presented a greater opportunity to improve campus navigation for students.
 
+![image](https://github.com/user-attachments/assets/6f3a39d2-5caf-4062-a23b-0640518d3c3a)
+
 
 # 7. Prototype
 
