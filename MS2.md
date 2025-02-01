@@ -53,6 +53,8 @@ Is there anything else you consider important about how to find your way around 
 
 ### Juan Pablo Peña
 
+| Question | Purpose |
+|----------|---------|
 | How do you usually obtain the academic materials you need for your courses? | To understand the primary ways students acquire their academic materials and the challenges they face. |
 | Have you ever tried to get second-hand materials, such as books or notes, from other students? | To explore whether students seek alternative ways to obtain materials and their experiences with them. |
 | What issues have you encountered when trying to buy or exchange materials on social media groups? | To identify the main problems students face when using informal platforms for academic materials. |
