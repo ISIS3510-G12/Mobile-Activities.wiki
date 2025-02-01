@@ -51,6 +51,15 @@ Would it be convenient for you to receive notifications or alerts about all kind
 If there was an application that combined an interactive campus map, information about events, etc., would you be willing to install it? | To confirm how open the interviewee is to installing a dedicated app on their personal device
 Is there anything else you consider important about how to find your way around or stay informed at the university? | To give the interviewee an opportunity to share additional insights, feedback, or concerns
 
+### Juan Pablo Peña
+
+| How do you usually obtain the academic materials you need for your courses? | To understand the primary ways students acquire their academic materials and the challenges they face. |
+| Have you ever tried to get second-hand materials, such as books or notes, from other students? | To explore whether students seek alternative ways to obtain materials and their experiences with them. |
+| What issues have you encountered when trying to buy or exchange materials on social media groups? | To identify the main problems students face when using informal platforms for academic materials. |
+| Would you find it useful to have a structured marketplace within the university for academic materials, notes, and tutoring? | To evaluate student interest in a centralized platform for exchanging or purchasing academic resources. |
+| How do you feel about the possibility of bartering materials instead of buying or selling them? | To understand if students would be interested in a barter system as a cost-effective alternative. |
+| Would you find it helpful if this marketplace also included tutoring services or summarized study guides? | To assess whether students see value in integrating academic support services alongside material exchanges. |
+
 
 # 3. Interview summary and complete audios
 
