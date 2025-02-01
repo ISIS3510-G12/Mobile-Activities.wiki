@@ -106,6 +106,7 @@ Most relevant audio segments from each interview: [Interview Highlights](https:/
 | Laura Carretero|[University Marketplace Interview](https://github.com/ISIS3510-G12/Mobile-Activities/blob/main/MS2-AudioFiles/University_marketplace.mp3)|
 | Juan Pablo Peña | [University marketplace Interview ](https://github.com/ISIS3510-G12/Mobile-Activities/blob/main/MS2-AudioFiles/University%20marketplace.m4a) |
 | Camilo Daza | [University ParkingApp Interview ]( https://github.com/ISIS3510-G12/Mobile-Activities/blob/main/MS2-AudioFiles/Parking%20app.m4a) |
+| Luis Castelblanco |[Gastronomic Offer ](https://github.com/ISIS3510-G12/Mobile-Activities/blob/main/MS2-AudioFiles/Gastronomic%20Options.mp3)
 
 # 4. Insights
 
