@@ -24,6 +24,14 @@ Juan David Rios
 | Do you stay informed about university events?                                       | To understand whether students currently keep track of university events and if they would find this information useful in an interactive map. |
 | Would you like this information to be included in the interactive map?              | To assess if integrating event information into the map would make the application more valuable for students, making it a one-stop solution for both navigation and activities. |
 
+Laura Julieth Carretero
+| Question | Purpose |
+|----------|---------|
+| What do you do with your academic materials after finishing a course? | To understand the fate of academic materials once the course is completed. |
+| Have you ever tried to sell, exchange, or give away your materials? | To explore whether the interviewee has considered selling, exchanging, or giving away materials. |
+| Have you used second-hand materials? Where do you usually look for them, and was it easy to find them? | To explore the interviewee's experience with second-hand materials and their search methods. |
+| How do you feel when you have to spend a lot of money on materials you will only use once? | To identify the interviewee’s emotions regarding the cost of academic materials. |
+| Have you had to make any sacrifices because you couldn't afford certain materials? | To explore whether the interviewee has had to make sacrifices or seek alternatives due to costs. |
 
 # 3. Interview summary and complete audios
 
@@ -32,7 +40,6 @@ Juan David Rios
 | Samuel Hernandez | [Campus Map Interview](https://github.com/ISIS3510-G12/Mobile-Activities/blob/main/MS2-AudioFiles/interview%20map.mp3) |
 | Juan David Rios| [Campus Map Interview](https://github.com/ISIS3510-G12/Mobile-Activities/blob/main/MS2-AudioFiles/interview%20map%20interactive.mp3)|
 | Laura Carretero|[University Marketplace Interview](https://github.com/ISIS3510-G12/Mobile-Activities/blob/main/MS2-AudioFiles/University_marketplace.mp3)|
-| Juan Pablo Peña | [https://github.com/ISIS3510-G12/Mobile-Activities/blob/main/MS2-AudioFiles/University%20marketplace.m4a] |
 
 # 4. Insights
 
