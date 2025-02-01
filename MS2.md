@@ -71,6 +71,7 @@ Is there anything else you consider important about how to find your way around 
 | Juan David Rios| [Campus Map Interview](https://github.com/ISIS3510-G12/Mobile-Activities/blob/main/MS2-AudioFiles/interview%20map%20interactive.mp3)|
 | Laura Carretero|[University Marketplace Interview](https://github.com/ISIS3510-G12/Mobile-Activities/blob/main/MS2-AudioFiles/University_marketplace.mp3)|
 | Juan Pablo Peña | [University marketplace Interview ](https://github.com/ISIS3510-G12/Mobile-Activities/blob/main/MS2-AudioFiles/University%20marketplace.m4a) |
+| Camilo Daza | [University ParkingApp Interview ]( https://github.com/ISIS3510-G12/Mobile-Activities/blob/main/MS2-AudioFiles/Parking%20app.m4a) |
 
 # 4. Insights
 
