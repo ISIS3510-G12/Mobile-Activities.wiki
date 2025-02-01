@@ -149,7 +149,25 @@ Most relevant audio segments from each interview: [Interview Highlights](https:/
 
 # 6. Brainstorming
 
+Overview of the brainstorming process
 
+The brainstorming process followed a structured methodology for the two selected problems: the interactive campus map application and the university barter/marketplace application. The process involved three main stages: problem exploration, ideation, and derived solution.
+
+1. Problem exploration
+
+The first stage focused on analyzing the problems based on the perspectives of the scenarios, journey maps, and interviews conducted by those who had chosen these topics.
+
+This step was crucial in helping group members who were less familiar with the topics to better understand them. It allowed them to contribute more informed ideas during the later stages of brainstorming.
+
+2. Ideation phase
+
+The divergence-convergence methodology was applied to generate and refine ideas. During the divergence phase, creativity was encouraged through an open brainstorming session where all ideas were welcomed, regardless of their feasibility. In the convergence phase, the best ideas were filtered and grouped based on impact, feasibility, and alignment with student needs.
+
+To prioritize solutions, a post-it voting method was used, where each participant could vote for the ideas they considered most viable.
+
+3. Derived solution
+
+Ultimately, the group chose to develop the interactive campus map application, as it presented a greater opportunity to improve campus navigation for students.
 
 
 # 7. Prototype
