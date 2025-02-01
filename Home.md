@@ -2,7 +2,7 @@
 
 This wiki references evidence of the team's weekly work.
 
-## MS1
+## [MS1](https://github.com/ISIS3510-G12/Mobile-Activities/wiki/MS1)
 
 ## [MS2](https://github.com/ISIS3510-G12/Mobile-Activities/wiki/MS2)
 
