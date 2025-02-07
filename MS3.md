@@ -41,25 +41,25 @@ After listing all potential ideas, we grouped them into three major categories:
 
 To ensure we capture the full potential of each idea, we expanded their possible implementations:
 
-**3D Visualization of Buildings**
+3D Visualization of Buildings
 * Allows students to explore campus buildings virtually.
 * Can be used for new students during orientation.
 * Could integrate with real-time information (e.g., class schedules, library occupancy).
 
-**GPS Path Highlighting**
+GPS Path Highlighting
 * Provides turn-by-turn navigation on campus.
 * Could include alerts for blocked pathways or construction areas.
 
-**360-degree View of Locations**
+360-degree View of Locations
 * Helps students visualize key campus areas before visiting.
 * Can integrate user-contributed images for different times of the year.
 
-**Section Displaying Upcoming University Events**
+Section Displaying Upcoming University Events
 * Centralized event calendar.
 * Customizable notifications based on interests.
 * Integration with student social groups for event recommendations.
 
-**Dropdown Menu to Select Buildings**
+Dropdown Menu to Select Buildings
 * Quick search feature for locating buildings.
 * Could display additional information (e.g., departments, contact details).
 
@@ -77,9 +77,10 @@ We started defining 5 evaluation criteria, and give an score from Low to High.
 
 From the evaluation, the highest-scoring ideas were:
 
-**GPS with live path highlighting (Score: 5.0)**
+PS with live path highlighting (Score: 5.0)
 * Ensures easy navigation for students.
 * Has a strong use case for both new and existing students.
+
 Section displaying upcoming university events (Score: 4.5)
 * Helps students stay informed about campus activities.
 * Encourages student engagement and participation.
