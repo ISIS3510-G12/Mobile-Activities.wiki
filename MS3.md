@@ -6,6 +6,7 @@
 Overview of the brainstorming process
 
 **Step 1: Choosing Between Campus Ideas vs Marketplace Ideas**
+
 After the brainstorming process, derived at the beginning of last MS, we finished with relevant ideas for both initiatives, campus app ideas and markeplace. After a debating within the team, we mapped the more relevant ideas for each one, their impact, feasibility, adoption and scope of the app. The main points are stated as follows:
 | **Criteria**         | **Campus Ideas **  | **Marketplace Ideas** |
 |----------------------|---------------------------------|-----------------------------|
