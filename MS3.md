@@ -19,16 +19,17 @@ After the brainstorming process, derived at the beginning of last MS, we finishe
 After reviewing these key points, we decided to continue with the campus ideas for better exploration and to apply Divergent and Convergent thinking to select the best approach for the app.
 
 **Step 2: Divergent thinking – Exploring Campus Ideas**
+
 We reviewed all the notes, which focus on campus functionality, navigation, and event visibility rather than marketplace-based ideas.
 After listing all potential ideas, we grouped them into three major categories:
 1.Building & Campus Information
-•	3D visualization of buildings (Samuel H)
-•	Section with interesting facts about the university, with pop-up notifications (Juan R)
-•	360-degree view of locations (Luis C)
+* 3D visualization of buildings (Samuel H)
+* Section with interesting facts about the university, with pop-up notifications (Juan R)
+* 360-degree view of locations (Luis C)
 2.Campus Navigation
-•	The GPS should work from the student’s current location and highlight the path in a specific color (Luis C)
-•	Dropdown menu to select a building (Camilo D)
-•	Possibility to navigate to specific floors (Camilo D)
+* The GPS should work from the student’s current location and highlight the path in a specific color (Luis C)
+* Dropdown menu to select a building (Camilo D)
+* Possibility to navigate to specific floors (Camilo D)
 3.Events and Interactive Features
 •	Section displaying upcoming university events (Samuel H)
 •	Favorite places marked by users (Samuel H)
