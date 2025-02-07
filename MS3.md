@@ -23,6 +23,7 @@ After reviewing these key points, we decided to continue with the campus ideas f
 
 We reviewed all the notes, which focus on campus functionality, navigation, and event visibility rather than marketplace-based ideas.
 After listing all potential ideas, we grouped them into three major categories:
+
 1.Building & Campus Information
 * 3D visualization of buildings (Samuel H)
 * Section with interesting facts about the university, with pop-up notifications (Juan R)
