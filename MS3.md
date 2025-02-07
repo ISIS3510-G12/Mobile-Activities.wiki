@@ -129,7 +129,7 @@ Problem that solve: Pain points of getting lost, being late, and finding the bes
 
 **Feature 2: Campus Information & Historical Points of Interest**
 
-Lack of accessible historical information and interest in discovering hidden campus stories
+**Problem that solves:** Lack of accessible historical information and interest in discovering hidden campus stories
 
 **Key Features:**
 
@@ -140,3 +140,18 @@ Lack of accessible historical information and interest in discovering hidden cam
 **Technology Used:**
 
 * Developed in Kotlin & Flutter for interactive UI elements.
+
+**Feature 3: Event Information & Personalized Notifications**
+
+**Problem that solves:** Missing event announcements, scattered event info, and reliance on outdated posters/social media.
+
+**Key Features:**
+
+* Displaying all upcoming university events, workshops and lectures
+* Users can filter events by category (academic, social, sports, cultural), location, or time.
+* Shows event locations within the campus, making it easier to find venues.
+
+**Technology Used:**
+
+* Social Media & Email API Integrations for seamless event discovery.
+* Developed in Kotlin & Flutter for push notifications and real-time updates.
