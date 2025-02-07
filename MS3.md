@@ -64,6 +64,7 @@ To ensure we capture the full potential of each idea, we expanded their possible
 * Could display additional information (e.g., departments, contact details).
 
 After this step, we have a range of ideas to get into more detail. We continue with the convergent step to filter and prioritize
+
 Step 3: Convergent Thinking:
 We started defining 5 evaluation criteria, and give an score from Low to High. 
 | **Idea**                                          | **Feasibility** | **Usefulness** | **Innovation** | **Integration** | **Engagement** | **Total Score** (1-5 scale) |
@@ -73,10 +74,12 @@ We started defining 5 evaluation criteria, and give an score from Low to High.
 | **Section displaying upcoming university events** |  High         |  High        |  Medium      |  High         |  High        | **4.5**                     |
 | **360-degree view of locations**                  | Medium        | High         | High         | Medium        |  High        | **4.0**                     |
 | **Dropdown menu to select buildings**             | High          |  High        |  Medium      |  High         |  Medium      | **4.0**                     |
+
 From the evaluation, the highest-scoring ideas were:
-GPS with live path highlighting (Score: 5.0)
-•	Ensures easy navigation for students.
-•	Has a strong use case for both new and existing students.
+
+**GPS with live path highlighting (Score: 5.0)**
+* Ensures easy navigation for students.
+* Has a strong use case for both new and existing students.
 Section displaying upcoming university events (Score: 4.5)
 •	Helps students stay informed about campus activities.
 •	Encourages student engagement and participation.
