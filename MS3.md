@@ -16,4 +16,8 @@
   
 ![Persona drawio](https://github.com/user-attachments/assets/ebb70136-7642-4690-920b-613d2f9b2cf5)
 
+## Person who wants to know about the campus
+
+![persona3](https://github.com/user-attachments/assets/2933211f-5e5f-482e-9ea3-9a335fe69fb9)
+
 ## Solution Description  
