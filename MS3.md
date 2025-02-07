@@ -26,14 +26,17 @@ After listing all potential ideas, we grouped them into three major categories:
 * 3D visualization of buildings (Samuel H)
 * Section with interesting facts about the university, with pop-up notifications (Juan R)
 * 360-degree view of locations (Luis C)
+
 2.Campus Navigation
 * The GPS should work from the student’s current location and highlight the path in a specific color (Luis C)
 * Dropdown menu to select a building (Camilo D)
 * Possibility to navigate to specific floors (Camilo D)
+
 3.Events and Interactive Features
-•	Section displaying upcoming university events (Samuel H)
-•	Favorite places marked by users (Samuel H)
-•	Guidance on nearby restaurant options around the university (Juan P)
+* Section displaying upcoming university events (Samuel H)
+* Favorite places marked by users (Samuel H)
+* Guidance on nearby restaurant options around the university (Juan P)
+
 To ensure we capture the full potential of each idea, we expanded their possible implementations:
 •	3D Visualization of Buildings
 •	Allows students to explore campus buildings virtually.
