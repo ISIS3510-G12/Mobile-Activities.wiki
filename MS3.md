@@ -18,6 +18,6 @@
 
 ## Person who wants to know about the campus places
 
-
+![persona3](https://github.com/user-attachments/assets/4d8b47d4-d0e0-4ac3-8c36-6901e9a8ce4e)
 
 ## Solution Description  
