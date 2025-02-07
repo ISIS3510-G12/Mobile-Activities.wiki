@@ -124,7 +124,7 @@ Problem that solve: Pain points of getting lost, being late, and finding the bes
 **Technology Used:**
 
 * GPS & Location Services for real-time positioning.
-* University Maps Integration with GIS data.
+* University Maps Integration
 * Developed in Kotlin (Android) & Flutter (iOS/Web).
 
 **Feature 2: Campus Information & Historical Points of Interest**
