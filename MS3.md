@@ -4,7 +4,8 @@
 ## Decision Process (Converge & Diverge Strategies)  
 
 Overview of the brainstorming process
-Step 1: Choosing Between Campus Ideas vs Marketplace Ideas
+
+**Step 1: Choosing Between Campus Ideas vs Marketplace Ideas**
 After the brainstorming process, derived at the beginning of last MS, we finished with relevant ideas for both initiatives, campus app ideas and markeplace. After a debating within the team, we mapped the more relevant ideas for each one, their impact, feasibility, adoption and scope of the app. The main points are stated as follows:
 | **Criteria**         | **Campus Ideas **  | **Marketplace Ideas** |
 |----------------------|---------------------------------|-----------------------------|
@@ -16,7 +17,8 @@ After the brainstorming process, derived at the beginning of last MS, we finishe
 
 
 After reviewing these key points, we decided to continue with the campus ideas for better exploration and to apply Divergent and Convergent thinking to select the best approach for the app.
-Step 2: Divergent thinking – Exploring Campus Ideas
+
+**Step 2: Divergent thinking – Exploring Campus Ideas**
 We reviewed all the notes, which focus on campus functionality, navigation, and event visibility rather than marketplace-based ideas.
 After listing all potential ideas, we grouped them into three major categories:
 1.Building & Campus Information
