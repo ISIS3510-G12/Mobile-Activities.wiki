@@ -109,3 +109,19 @@ From all of the above, we selected the idea of the campus with specific capabili
 ![persona3](https://github.com/user-attachments/assets/4d8b47d4-d0e0-4ac3-8c36-6901e9a8ce4e)
 
 ## Solution Description  
+Our Campus app is designed to solve the needs of personas like new students that want to be informed better about the campus navigation, person that want to learn about the university events and the person that want more information about the historic buildings of the campus. We structured the solution into three core functionalities to align with the personas needs:
+
+Feature 1: Interactive Campus Map with Real-Time Navigation
+Problem that solve: Pain points of getting lost, being late, and finding the best route.
+**Key Features:**
+
+* GPS Path Highlighting: Students input their destination (e.g., classrooms, library, cafeteria), and the system will generate the best real-time route with turn-by-turn guidance.
+* Multi-Floor Navigation: For buildings with multiple floors, the system will provide elevator and staircase directions to ensure accessibility.
+* Signal Strength Indicator: Helps students locate Wi-Fi zones for better connectivity (useful for online classes/studying).
+
+**Technology Used:**
+
+* GPS & Location Services for real-time positioning.
+* University Maps Integration with GIS data.
+* Developed in Kotlin (Android) & Flutter (iOS/Web).
+
