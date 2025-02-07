@@ -2,6 +2,72 @@
 
 ## Brainstorming Process and Ideas  
 ## Decision Process (Converge & Diverge Strategies)  
+
+Overview of the brainstorming process
+Step 1: Choosing Between Campus Ideas vs Marketplace Ideas
+After the brainstorming process, derived at the beginning of last MS, we finished with relevant ideas for both initiatives, campus app ideas and markeplace. After a debating within the team, we mapped the more relevant ideas for each one, their impact, feasibility, adoption and scope of the app. The main points are stated as follows:
+| **Criteria**         | **Campus Ideas **  | **Marketplace Ideas** |
+|----------------------|---------------------------------|-----------------------------|
+| **Relevance**       | Directly impacts students' daily experience on campus (navigation, safety, information) | Focuses on buying/selling interactions, which may not be a primary need for all students |
+| **Impact**          | Improves student mobility, safety, and access to information | Beneficial for a specific subset of students (those looking to buy/sell/rent) |
+| **Feasibility**     | Can be integrated with existing university infrastructure (maps, directories, security services) | Requires building a user base, moderating listings, and handling transactions |
+| **Adoption**        | More likely to be used by the majority of students | Adoption depends on active sellers and buyers, making engagement unpredictable |
+| **Scope Alignment** | Addresses broad student needs (navigation, safety, university services) | Focuses more on individual transactions, which may not align with a general campus improvement goal |
+After reviewing these key points, we decided to continue with the campus ideas for better exploration and to apply Divergent and Convergent thinking to select the best approach for the app.
+Step 2: Divergent thinking – Exploring Campus Ideas
+We reviewed all the notes, which focus on campus functionality, navigation, and event visibility rather than marketplace-based ideas.
+After listing all potential ideas, we grouped them into three major categories:
+1.Building & Campus Information
+•	3D visualization of buildings (Samuel H)
+•	Section with interesting facts about the university, with pop-up notifications (Juan R)
+•	360-degree view of locations (Luis C)
+2.Campus Navigation
+•	The GPS should work from the student’s current location and highlight the path in a specific color (Luis C)
+•	Dropdown menu to select a building (Camilo D)
+•	Possibility to navigate to specific floors (Camilo D)
+3.Events and Interactive Features
+•	Section displaying upcoming university events (Samuel H)
+•	Favorite places marked by users (Samuel H)
+•	Guidance on nearby restaurant options around the university (Juan P)
+To ensure we capture the full potential of each idea, we expanded their possible implementations:
+•	3D Visualization of Buildings
+•	Allows students to explore campus buildings virtually.
+•	Can be used for new students during orientation.
+•	Could integrate with real-time information (e.g., class schedules, library occupancy).
+•	GPS Path Highlighting
+•	Provides turn-by-turn navigation on campus.
+•	Could include alerts for blocked pathways or construction areas.
+•	360-degree View of Locations
+•	Helps students visualize key campus areas before visiting.
+•	Can integrate user-contributed images for different times of the year.
+•	Section Displaying Upcoming University Events
+•	Centralized event calendar.
+•	Customizable notifications based on interests.
+•	Integration with student social groups for event recommendations.
+•	Dropdown Menu to Select Buildings
+•	Quick search feature for locating buildings.
+•	Could display additional information (e.g., departments, contact details).
+After this step, we have a range of ideas to get into more detail. We continue with the convergent step to filter and prioritize
+Step 3: Convergent Thinking:
+We started defining 5 evaluation criteria, and give an score from Low to High. 
+| **Idea**                                          | **Feasibility** | **Usefulness** | **Innovation** | **Integration** | **Engagement** | **Total Score** (1-5 scale) |
+|--------------------------------------------------|---------------|--------------|--------------|---------------|--------------|---------------------------|
+| **3D visualization of buildings**                 |  Medium       |  High        |  High        |  Medium       |  High        | **4.0**                     |
+| **GPS with live path highlighting**               | High          |  High        | High         |  High         |  High        | **5.0**                     |
+| **Section displaying upcoming university events** |  High         |  High        |  Medium      |  High         |  High        | **4.5**                     |
+| **360-degree view of locations**                  | Medium        | High         | High         | Medium        |  High        | **4.0**                     |
+| **Dropdown menu to select buildings**             | High          |  High        |  Medium      |  High         |  Medium      | **4.0**                     |
+From the evaluation, the highest-scoring ideas were:
+GPS with live path highlighting (Score: 5.0)
+•	Ensures easy navigation for students.
+•	Has a strong use case for both new and existing students.
+Section displaying upcoming university events (Score: 4.5)
+•	Helps students stay informed about campus activities.
+•	Encourages student engagement and participation.
+3D visualization of buildings (Score: 4.0)
+•	Useful for orientation and student services.
+
+
 ## Empathy Maps 
 ### Person interested in historical places and curiosities of the campus
 
