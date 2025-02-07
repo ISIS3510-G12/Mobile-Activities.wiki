@@ -13,6 +13,8 @@ After the brainstorming process, derived at the beginning of last MS, we finishe
 | **Feasibility**     | Can be integrated with existing university infrastructure (maps, directories, security services) | Requires building a user base, moderating listings, and handling transactions |
 | **Adoption**        | More likely to be used by the majority of students | Adoption depends on active sellers and buyers, making engagement unpredictable |
 | **Scope Alignment** | Addresses broad student needs (navigation, safety, university services) | Focuses more on individual transactions, which may not align with a general campus improvement goal |
+
+
 After reviewing these key points, we decided to continue with the campus ideas for better exploration and to apply Divergent and Convergent thinking to select the best approach for the app.
 Step 2: Divergent thinking – Exploring Campus Ideas
 We reviewed all the notes, which focus on campus functionality, navigation, and event visibility rather than marketplace-based ideas.
