@@ -8,7 +8,7 @@ Overview of the brainstorming process
 **Step 1: Choosing Between Campus Ideas vs Marketplace Ideas**
 
 After the brainstorming process, derived at the beginning of last MS, we finished with relevant ideas for both initiatives, campus app ideas and markeplace. After a debating within the team, we mapped the more relevant ideas for each one, their impact, feasibility, adoption and scope of the app. The main points are stated as follows:
-| **Criteria**         | **Campus Ideas **  | **Marketplace Ideas** |
+| **Criteria**         | **Campus Ideas**  | **Marketplace Ideas** |
 |----------------------|---------------------------------|-----------------------------|
 | **Relevance**       | Directly impacts students' daily experience on campus (navigation, safety, information) | Focuses on buying/selling interactions, which may not be a primary need for all students |
 | **Impact**          | Improves student mobility, safety, and access to information | Beneficial for a specific subset of students (those looking to buy/sell/rent) |
