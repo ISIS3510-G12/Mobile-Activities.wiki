@@ -127,3 +127,16 @@ Problem that solve: Pain points of getting lost, being late, and finding the bes
 * University Maps Integration with GIS data.
 * Developed in Kotlin (Android) & Flutter (iOS/Web).
 
+**Feature 2: Campus Information & Historical Points of Interest**
+
+Lack of accessible historical information and interest in discovering hidden campus stories
+
+**Key Features:**
+
+* Self-Guided Historical Tours: Users can follow interactive tours with descriptions historical buildings and statues
+* User-Generated Content: Students and faculty can add interesting facts, comments, and pictures to enrich the knowledge base of the university.
+* QR Code Integration: Historical locations will have QR codes that students can scan to retrieve detailed information about a site instantly.
+
+**Technology Used:**
+
+* Developed in Kotlin & Flutter for interactive UI elements.
