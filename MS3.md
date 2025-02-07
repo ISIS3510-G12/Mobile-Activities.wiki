@@ -67,7 +67,7 @@ After this step, we have a range of ideas to get into more detail. We continue w
 
 **Step 3: Convergent Thinking:**
 We started defining 5 evaluation criteria, and give an score from Low to High. 
-| **Idea**                                          | **Feasibility** | **Usefulness** | **Innovation** | **Integration** | **Engagement** | **Total Score** (1-5 scale) |
+| **Idea**                                          | **Feasibility** | **Usefulness** | **Innovation** | **Integration** | **Engagement** | **Total Score** (1-5) |
 |--------------------------------------------------|---------------|--------------|--------------|---------------|--------------|---------------------------|
 | **3D visualization of buildings**                 |  Medium       |  High        |  High        |  Medium       |  High        | **4.0**                     |
 | **GPS with live path highlighting**               | High          |  High        | High         |  High         |  High        | **5.0**                     |
@@ -77,15 +77,15 @@ We started defining 5 evaluation criteria, and give an score from Low to High.
 
 From the evaluation, the highest-scoring ideas were:
 
-PS with live path highlighting (Score: 5.0)
+PS with live path highlighting 
 * Ensures easy navigation for students.
 * Has a strong use case for both new and existing students.
 
-Section displaying upcoming university events (Score: 4.5)
+Section displaying upcoming university events 
 * Helps students stay informed about campus activities.
 * Encourages student engagement and participation.
 
-3D visualization of buildings (Score: 4.0)
+3D visualization of buildings 
 * Useful for orientation and student services.
 
 
