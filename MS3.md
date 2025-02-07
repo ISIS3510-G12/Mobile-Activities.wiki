@@ -40,23 +40,29 @@ After listing all potential ideas, we grouped them into three major categories:
 * Guidance on nearby restaurant options around the university (Juan P)
 
 To ensure we capture the full potential of each idea, we expanded their possible implementations:
-•	3D Visualization of Buildings
-•	Allows students to explore campus buildings virtually.
-•	Can be used for new students during orientation.
-•	Could integrate with real-time information (e.g., class schedules, library occupancy).
-•	GPS Path Highlighting
-•	Provides turn-by-turn navigation on campus.
-•	Could include alerts for blocked pathways or construction areas.
-•	360-degree View of Locations
-•	Helps students visualize key campus areas before visiting.
-•	Can integrate user-contributed images for different times of the year.
-•	Section Displaying Upcoming University Events
-•	Centralized event calendar.
-•	Customizable notifications based on interests.
-•	Integration with student social groups for event recommendations.
-•	Dropdown Menu to Select Buildings
-•	Quick search feature for locating buildings.
-•	Could display additional information (e.g., departments, contact details).
+
+**3D Visualization of Buildings**
+* Allows students to explore campus buildings virtually.
+* Can be used for new students during orientation.
+* Could integrate with real-time information (e.g., class schedules, library occupancy).
+
+**GPS Path Highlighting**
+* Provides turn-by-turn navigation on campus.
+* Could include alerts for blocked pathways or construction areas.
+
+**360-degree View of Locations**
+* Helps students visualize key campus areas before visiting.
+* Can integrate user-contributed images for different times of the year.
+
+**Section Displaying Upcoming University Events**
+* Centralized event calendar.
+* Customizable notifications based on interests.
+* Integration with student social groups for event recommendations.
+
+**Dropdown Menu to Select Buildings**
+* Quick search feature for locating buildings.
+* Could display additional information (e.g., departments, contact details).
+
 After this step, we have a range of ideas to get into more detail. We continue with the convergent step to filter and prioritize
 Step 3: Convergent Thinking:
 We started defining 5 evaluation criteria, and give an score from Low to High. 
