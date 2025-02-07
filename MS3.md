@@ -77,17 +77,18 @@ We started defining 5 evaluation criteria, and give an score from Low to High.
 
 From the evaluation, the highest-scoring ideas were:
 
-PS with live path highlighting 
-* Ensures easy navigation for students.
-* Has a strong use case for both new and existing students.
+GPS with live path highlighting 
+* Ensures easy navigation for student
+* Has a strong use case for both new and existing students
 
 Section displaying upcoming university events 
-* Helps students stay informed about campus activities.
-* Encourages student engagement and participation.
+* Helps students stay informed about campus activities
+* Encourages student engagement and participation
 
 3D visualization of buildings 
-* Useful for orientation and student services.
+* Useful for orientation and student services
 
+From all of the above, we selected the idea of the campus with specific capabilities in mind to give the best value to the users. After this decision process, we continue with empathy maps and personas definition to contrast the ideas with the user needs.
 
 ## Empathy Maps 
 ### Person interested in historical places and curiosities of the campus
