@@ -4,7 +4,13 @@
 ## Decision Process (Converge & Diverge Strategies)  
 ## Empathy Maps 
 ### Person interested in historical places and curiosities of the campus
-![Persona drawio](https://github.com/user-attachments/assets/3ed2145f-5a24-4cd3-a6b8-4ce9ddb91233)
+
+![map](https://github.com/user-attachments/assets/3ed2145f-5a24-4cd3-a6b8-4ce9ddb91233)
+
+### Person interested in university events but not receiving all email notifications
+
+![map](https://github.com/user-attachments/assets/66f0afad-7d07-4af8-8efd-f3c22234bc3f)
+
 ## Personas
 ### Person who does not know the campus
   
