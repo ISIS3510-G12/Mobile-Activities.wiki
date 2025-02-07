@@ -111,8 +111,10 @@ From all of the above, we selected the idea of the campus with specific capabili
 ## Solution Description  
 Our Campus app is designed to solve the needs of personas like new students that want to be informed better about the campus navigation, person that want to learn about the university events and the person that want more information about the historic buildings of the campus. We structured the solution into three core functionalities to align with the personas needs:
 
-Feature 1: Interactive Campus Map with Real-Time Navigation
+**Feature 1: Interactive Campus Map with Real-Time Navigation**
+
 Problem that solve: Pain points of getting lost, being late, and finding the best route.
+
 **Key Features:**
 
 * GPS Path Highlighting: Students input their destination (e.g., classrooms, library, cafeteria), and the system will generate the best real-time route with turn-by-turn guidance.
