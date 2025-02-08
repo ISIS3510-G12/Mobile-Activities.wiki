@@ -108,6 +108,11 @@ From all of the above, we selected the idea of the campus with specific capabili
 
 ![persona3](https://github.com/user-attachments/assets/4d8b47d4-d0e0-4ac3-8c36-6901e9a8ce4e)
 
+## Person who wants to know about the campus events
+
+![Persona](https://github.com/user-attachments/assets/09245f3d-7595-4b3e-8a39-8d0c76d06127)
+
+
 ## Solution Description  
 Our Campus app is designed to solve the needs of personas like new students that want to be informed better about the campus navigation, person that want to learn about the university events and the person that want more information about the historic buildings of the campus. We structured the solution into three core functionalities to align with the personas needs:
 
