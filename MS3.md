@@ -4,6 +4,33 @@
 
 ![WhatsApp Image 2025-02-07 at 8 32 39 PM](https://github.com/user-attachments/assets/45679fe5-d9e5-4a73-8697-94608e973246)
 
+**1. Give ideas in the collaborative Canva**
+
+We initiated our brainstorming session with two main concepts: a Campus Map and a Marketplace. To capture everyone’s input, we used Canva, where each team member could contribute sticky notes with ideas for both projects
+
+**2. Group Discussion**
+
+We reviewed all the ideas in both categories. We asked clarifying questions and discussed the relevance, impact, and potential adoption of each idea. Following these discussions, we unanimously decided to proceed with the Campus Map project
+
+**3. Voting**
+
+WWith the Campus Map chosen, we conducted a voting session:
+
+- Each team member had 2 votes.
+- No one was allowed to vote for their own idea.
+
+**4. Ideas**
+
+- Section displaying upcoming university events
+- The GPS should work from the student's current location and highlight the path in a specific color
+- Section with interesting facts about the university, with pop-up notifications
+- Suggest popular places based on other users' preferences
+- Comments about locations
+- Favorite places marked by the user
+- Possibility to navigate to specific floors
+- Guidance on nearby restaurants options around the university
+- Dropdown menu to select a building
+
 
 ## Decision Process (Converge & Diverge Strategies)  
 
