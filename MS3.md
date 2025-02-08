@@ -130,6 +130,10 @@ From all of the above, we selected the idea of the campus with specific capabili
 
 ![map](https://github.com/user-attachments/assets/66f0afad-7d07-4af8-8efd-f3c22234bc3f)
 
+### Student struggling with campus navigation and event organization
+![Empathy map Template_2025-02-08_02-02-22](https://github.com/user-attachments/assets/36aceca3-2ca3-42bb-ab42-d2a7e7a7a88b)
+
+
 ## Personas
 ### Person who does not know the campus
   
