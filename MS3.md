@@ -1,6 +1,10 @@
 # Project Brainstorming and Selection Report
 
 ## Brainstorming Process and Ideas  
+
+![WhatsApp Image 2025-02-07 at 8 32 39 PM](https://github.com/user-attachments/assets/45679fe5-d9e5-4a73-8697-94608e973246)
+
+
 ## Decision Process (Converge & Diverge Strategies)  
 
 Overview of the brainstorming process
