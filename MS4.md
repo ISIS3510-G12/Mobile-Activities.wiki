@@ -2,7 +2,7 @@
 
 ## Problem description and Problem proposed solution
 
-## Anlytics Persona
+## Analytics Persona
 
 ## Problem Alternative Solutions (PAS)
 
