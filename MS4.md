@@ -2,6 +2,12 @@
 
 ## Problem description and Problem proposed solution
 
+Problem Description:
+Students and visitors face difficulties navigating the campus, locating key buildings, learning about historical landmarks, and staying updated on campus events. These challenges lead to confusion, delays, and missed opportunities for engagement.
+
+Solution Description:
+The Campus Map App offers an interactive and user-friendly platform that helps students and visitors navigate the campus efficiently, discover important buildings and landmarks, and stay informed about upcoming events through real-time notifications and personalized recommendations.
+
 ## Analytics Persona
 
 ![Persona](https://github.com/user-attachments/assets/2f0bae78-5c39-49c7-9daa-159be92bf881)
