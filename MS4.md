@@ -4,6 +4,9 @@
 
 ## Analytics Persona
 
+![Persona](https://github.com/user-attachments/assets/2f0bae78-5c39-49c7-9daa-159be92bf881)
+
+
 ## Problem Alternative Solutions (PAS)
 
 **1.** Problem: Students, especially new students, have a hard time finding buildings and classrooms on campus. This causes stress and can cause them to be late for classes or important events.
