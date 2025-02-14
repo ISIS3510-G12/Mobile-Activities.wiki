@@ -6,7 +6,7 @@
 
 ## Problem Alternative Solutions (PAS)
 
-Problem: Students, especially new students, have a hard time finding buildings and classrooms on campus. This causes stress and can cause them to be late for classes or important events.
+**1.** Problem: Students, especially new students, have a hard time finding buildings and classrooms on campus. This causes stress and can cause them to be late for classes or important events.
 
 Alternatives: Currently, students rely on asking other students or guards, which can sometimes be confusing or time-consuming.
 
