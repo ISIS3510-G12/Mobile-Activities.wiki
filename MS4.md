@@ -30,3 +30,4 @@
 * How does the engagement rate of the event calendar feature compare across different student demographics? (Type 2 and Type 3)
 
 ## VD Map
+![Diagrama en blanco](https://github.com/user-attachments/assets/1dc9fd53-c97a-4618-bf39-70da1f31d726)
