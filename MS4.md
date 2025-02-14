@@ -6,6 +6,12 @@
 
 ## Problem Alternative Solutions (PAS)
 
+Problem: Students, especially new students, have a hard time finding buildings and classrooms on campus. This causes stress and can cause them to be late for classes or important events.
+
+Alternatives: Currently, students rely on asking other students or guards, which can sometimes be confusing or time-consuming.
+
+Solution: A GPS navigation feature in the campus app that guides students in real time, highlighting the route from their current location to their destination, with specific directions for floors and entrances.
+
 ## Context Canvas
 
 ## Business Questions
