@@ -18,6 +18,11 @@ Alternatives: Students rely on email or social media to find out about events, w
 
 Solution: A section in the campus app that centralizes university events, allowing students to receive personalized notifications based on their interests and making it easier to register or receive reminders.
 
+| **Problem** | **Alternative** | **Solution** |
+|----------------------|---------------------------------|-----------------------------|
+| Users interested in the university's history have difficulty accessing content about the campus's heritage | Users manually search through printed material, online articles, or social media, but these resources are not interactive | Provide a map within the app that highlights historical points of interest and provides engaging facts while users explore the campus |
+| Users are unaware of the rich historical landmarks on campus | Users may attend events organized to highlight the university’s historical landmarks, but this often requires effort to find and participate in such events, and not everyone will attend | Points in the map that show historical points of interest while they use the app for other campus-related tasks |
+
 ## Context Canvas
 
 ## Business Questions
