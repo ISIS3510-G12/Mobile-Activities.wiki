@@ -16,7 +16,7 @@
 * What are the most consulted university events within the application?
 * Which types of events (academic, cultural, sports, social) have the lowest attendance rates?
 * Which campus locations are searched for most frequently in the navigation feature?
-* How does user walking speed vary across different campus paths, and can we identify areas where students tend to slow down due to obstacles or congestion?
+* Which navigation difficulties or problems with current features do users report most frequently?
 
 ### Type3 - Features analysis:
 * From which campus locations do students most frequently access the application? 
