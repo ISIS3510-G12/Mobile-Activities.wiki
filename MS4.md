@@ -23,6 +23,11 @@ Solution: A section in the campus app that centralizes university events, allowi
 | Users interested in the university's history have difficulty accessing content about the campus's heritage | Users manually search through printed material, online articles, or social media, but these resources are not interactive | Provide a map within the app that highlights historical points of interest and provides engaging facts while users explore the campus |
 | Users are unaware of the rich historical landmarks on campus | Users may attend events organized to highlight the university’s historical landmarks, but this often requires effort to find and participate in such events, and not everyone will attend | Points in the map that show historical points of interest while they use the app for other campus-related tasks |
 
+| **Problem** | **Alternative** | **Solution** |
+|----------------------|---------------------------------|-----------------------------|
+|Students and university staff struggle to locate well-being spaces such as libraries, rest areas, green spaces for relaxation, and recreational zones. This can affect their comfort and overall well-being on campus, limiting their access to areas that promote a healthy study environment and moments of relaxation between classes | Currently, students rely on printed maps placed on certain floors and on asking other students or campus staff for directions. However, these maps only display the distribution of buildings and classrooms, without specifically highlighting well-being zones. As a result, students may experience confusion and waste time searching for these spaces |  Implement an interactive map within the campus app that clearly identifies these well-being zones, providing detailed information on their availability, capacity, and the services offered in each space. Additionally, the app could include filters that allow users to search for specific features, such as quiet areas or ergonomic furniture for studying|
+
+
 ## Context Canvas
 
 ## Business Questions
