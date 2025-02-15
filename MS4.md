@@ -32,6 +32,9 @@ The Campus Map App offers an interactive and user-friendly platform that helps s
 
 ## Context Canvas
 
+![contexts canvas](https://github.com/user-attachments/assets/a2039aa5-4a65-4f49-81be-b5b3922b0243)
+
+
 ## Business Questions
 ### Type1 App's Telemetry:
 * What is the failure rate of the navigation system across different device types and operating systems?
