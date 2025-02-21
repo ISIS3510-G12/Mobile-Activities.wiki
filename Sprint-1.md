@@ -1,3 +1,10 @@
+# Sprint 1 – Solution Context and Design  
+
+## Problem Definition and Value Proposition  
+## Problem Analysis Using PAS Structure  
+## Context Canvas  
+## Personas Development  
+## Empathy Maps  
 
 ## Business Questions
 ### Type1 App's Telemetry:
@@ -24,6 +31,9 @@
 * How does the engagement rate of the event calendar feature compare across different student demographics? (Type 2 and Type 3)
 * What is the retention rate of users who interact with the event calendar feature, and how does it vary by demographic factors? (Type 2 and Type 3)
 
+## VD Map  
+
+## Functional Scenarios (FS)  
 
 ## Quality Scenarios QS
 
