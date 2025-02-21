@@ -32,6 +32,8 @@
 * What is the retention rate of users who interact with the event calendar feature, and how does it vary by demographic factors? (Type 2 and Type 3)
 
 ## VD Map  
+![Diagrama en blanco (2)](https://github.com/user-attachments/assets/b160f71e-5a34-487f-a624-8a06d8dcad6a)
+
 
 ## Functional Scenarios (FS)  
 
