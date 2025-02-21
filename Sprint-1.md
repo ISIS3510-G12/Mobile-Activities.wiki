@@ -13,6 +13,21 @@ The Campus Map App offers an interactive and user-friendly platform that helps s
 • Partnerships: Collaborations with campus services for promoting events and facilities.
 
 ## Problem Analysis Using PAS Structure  
+| **Problem** | **Alternative** | **Solution** |
+|-------------|-----------------|--------------|
+| Students struggle to find buildings and classrooms. | Ask guards or other students, often leading to confusion. | A GPS navigation feature guiding students with real-time, floor-specific directions. |
+| Students miss out on events relevant to them. | Relying on emails or social media which are scattered and inefficient. | A centralized event hub with personalized notifications. |
+| Users can't easily access campus history. | Searching printed materials or online articles. | An interactive map highlighting historical landmarks with engaging facts. |
+| Students don't know about well-being spaces. | Using printed maps without specific well-being zones. | An interactive map showing libraries, green spaces, and rest areas with filters for preferences. |
+| Difficulty finding essential facilities (restrooms, elevators, etc.). | Relying on word-of-mouth or incomplete directories. | A searchable map with geolocation and accessibility routes. |
+| Confusion locating event venues on campus. | Using generic instructions from emails/social media. | Step-by-step navigation to event locations with access points and floor details. |
+| Missing event schedule changes. | Emails or social media updates that students may miss. | Real-time notifications for schedule/location changes within the app. |
+| Accessibility challenges for disabled students. | Asking for directions, often inaccurate or incomplete. | Optimized routes showing ramps, elevators, and avoiding stairs. |
+| Overcrowding during peak hours. | Guessing the best routes or times. | Dynamic route suggestions based on real-time crowd data. |
+| Visitors unfamiliar with campus struggle to navigate. | Printed maps or asking for directions. | A visitor-friendly mode highlighting key spots and guided tours. |
+| Students unaware of campus services (bookstores, cafeterias). | Random exploration or word-of-mouth. | Highlight services on the map with reviews and current offers. |
+| International students face language barriers. | Relying on limited English resources. | Multi-language support within the app for better accessibility. |
+
 ## Context Canvas  
 ## Personas Development  
 ## Empathy Maps  
