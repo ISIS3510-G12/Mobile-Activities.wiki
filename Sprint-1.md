@@ -29,6 +29,9 @@ The Campus Map App offers an interactive and user-friendly platform that helps s
 | International students face language barriers. | Relying on limited English resources. | Multi-language support within the app for better accessibility. |
 
 ## Context Canvas  
+![image](https://github.com/user-attachments/assets/8cee6383-7445-4670-ae69-b3cdca0dd069)
+
+
 ## Personas Development  
 ## Empathy Maps  
 
