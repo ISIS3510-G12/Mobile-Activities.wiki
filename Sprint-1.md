@@ -47,7 +47,7 @@ The Campus Map App offers an interactive and user-friendly platform that helps s
 * Which navigation difficulties or problems with current features do users report most frequently?
 
 ### Type3 - Features analysis:
-* From which campus locations do students most frequently access the application? 
+* Which campus zones exhibit the highest engagement with specific application features (e.g., navigation, event calendar), and how do usage patterns differ across these zones? 
 * Which navigation feature (multi-floor guidance, guided tours, standard GPS routing) has the lowest usage rate, and what is its abandonment rate after activation?
 * What percentage of users complete a full guided historical tour without exiting the app?
 * Which specific sub-features within the navigation tool (e.g., reference point, step-by-step directions, real-time congestion alerts) are most frequently used during peak hours?
