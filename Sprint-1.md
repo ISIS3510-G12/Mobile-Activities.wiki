@@ -1,6 +1,16 @@
 # Sprint 1 – Solution Context and Design  
 
-## Problem Definition and Value Proposition  
+## Problem Definition and Value Proposition 
+
+Problem Description:
+Students and visitors face difficulties navigating the campus, locating key buildings, learning about historical landmarks, and staying updated on campus events. These challenges lead to confusion, delays, and missed opportunities for engagement.
+Proposed Solution:
+The Campus Map App offers an interactive and user-friendly platform that helps students and visitors navigate the campus efficiently. It enables users to discover important buildings and landmarks and stay informed about upcoming events through real-time notifications and personalized recommendations.
+Revenue Model:
+•	Advertisements: Local businesses (cafeterias, bookstores) can advertise within the app, targeting users based on their navigation data.
+•	Partnerships: Collaborations with campus services for promoting events and facilities.
+
+ 
 ## Problem Analysis Using PAS Structure  
 ## Context Canvas  
 ## Personas Development  
