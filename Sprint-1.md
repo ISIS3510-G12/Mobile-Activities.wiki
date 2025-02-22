@@ -32,7 +32,11 @@ The Campus Map App offers an interactive and user-friendly platform that helps s
 ![image](https://github.com/user-attachments/assets/8cee6383-7445-4670-ae69-b3cdca0dd069)
 
 
-## Personas Development  
+## Personas Development
+
+![Personas Sprint1 drawio](https://github.com/user-attachments/assets/05720d54-4c9d-4e73-94ad-ec9f41df3155)
+
+
 ## Empathy Maps  
 
 ## Business Questions
