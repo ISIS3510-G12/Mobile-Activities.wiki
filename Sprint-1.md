@@ -42,12 +42,16 @@ The Campus Map App offers an interactive and user-friendly platform that helps s
 
 ## Empathy Maps  
 
+### Person having difficulty navigating the campus 
 ![Empathy map Template_1_page-0001](https://github.com/user-attachments/assets/a0d33fa4-8160-4533-960c-34d83fad7020)
 
+### Person fascinated by the historical landmarks and unique curiosities of the campus.
 ![Empathy map Template_2_page-0001](https://github.com/user-attachments/assets/4816a24c-ded2-4dbd-a7c7-abb1bc7d46c6)
 
+### Person enthusiastic about university events but not receiving all relevant notifications.
 ![Copy of Empathy map Template_2025-02-22_01-51-37_page-0001](https://github.com/user-attachments/assets/770b6b82-847c-4772-a5ef-f2a5e2d94409)
 
+### Person with mobility challenges who relies on accessible routes and facilities to navigate the campus.
 ![Copy of Empathy map Template_2025-02-22_02-07-06_page-0001](https://github.com/user-attachments/assets/c71fa172-3f3e-4034-9a98-061660892911)
 
 
