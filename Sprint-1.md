@@ -136,3 +136,6 @@ The Campus Map App offers an interactive and user-friendly platform that helps s
 | App Usage in Offline Mode                       | Availability, Resilience                       | A user is en route to the parking lot when network connectivity is suddenly lost.                                                                                           | The mobile device loses internet access due to environmental factors.                                                        | The app transitions to an offline mode that provides cached data and basic navigation instructions while continuously attempting to reconnect in the background.                              |
 | Handling High Volume of Notifications           | Usability, Scalability            | During a high-traffic period, the app sends multiple push notifications about parking spot availability and event reminders.                                                  | The user becomes overwhelmed by an excessive number of notifications.                                                      | The system aggregates non-critical notifications, prioritizes urgent alerts, and allows users to customize notification settings to reduce distraction while ensuring important updates are received. |
 
+## Ethics component
+
+[Ethics components](https://youtu.be/m8vEdua9t4o)
