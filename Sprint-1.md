@@ -44,6 +44,10 @@ The Campus Map App offers an interactive and user-friendly platform that helps s
 
 ![Personas Sprint1-Andrea drawio](https://github.com/user-attachments/assets/22550f05-2319-4b0d-8ddf-07db323336d8)
 
+### Person who does not know the campus
+  
+![Persona drawio](https://github.com/user-attachments/assets/ebb70136-7642-4690-920b-613d2f9b2cf5)
+
 ## Analytics personas
 
 ![Persona (1)](https://github.com/user-attachments/assets/dc3ac208-05e0-47c7-a086-cf453af70606)
