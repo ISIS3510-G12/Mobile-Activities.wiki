@@ -147,7 +147,11 @@ Our mockups showcase the final visual structure of our application, illustrating
 1. **Registration & Login**  
 Users can sign up or log in using their credentials or seamlessly authenticate via social media accounts.  
 
-![image](https://github.com/user-attachments/assets/72dc6ee3-fa64-411d-bf46-eb0aed0c5901)
+![Splash Screen](https://github.com/user-attachments/assets/d3a5e29a-e9ad-406d-906b-552cfa414613)
+![Get Started](https://github.com/user-attachments/assets/83b0b0b9-5c61-430f-a081-a3da9fa18bd7)
+![Sign In](https://github.com/user-attachments/assets/a9b39071-ac83-49e3-8da6-9c561f5953c1)
+![Sign Up](https://github.com/user-attachments/assets/cdd344d2-5e41-41d1-8c37-7784a2ba5367)
+
 
 2. **Home**  
 The home screen offers a curated selection of locations along with personalized recommendations.
