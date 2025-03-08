@@ -179,11 +179,17 @@ Favorite locations can be saved for quick access, with filtering options for enh
 5. **Profile Management**  
 Users have the ability to update and modify their personal information with ease.
 
-![image](https://github.com/user-attachments/assets/fae86486-eb5a-426e-b444-8957f0be490c)
+| Account | Account (Edit Profile) |
+|---------|------------------------|
+| ![Account](https://github.com/user-attachments/assets/37250ab6-de44-4579-bcb6-abb47cb4344b) | ![Account1](https://github.com/user-attachments/assets/1b89a9ee-9189-4048-ad82-a7e778fd8062) |
+
 
 6. **Preferences & Notifications**  
 Language preferences can be adjusted, and users can customize the types of notifications they wish to receive.  
 
-![image](https://github.com/user-attachments/assets/2e7c9a88-a9ce-4b1f-a4dd-39a51f9f6eb5)
+| Account (Languages & Preferences) | Account (Notification Settings) |
+|-----------------------------------|--------------------------------|
+| ![Account2](https://github.com/user-attachments/assets/a789ec2b-6936-44c8-b4c8-0205f8e7130d) | ![Account3](https://github.com/user-attachments/assets/1e3fc948-bb83-42bc-9439-b0f8edff9386) |
+
 
 
