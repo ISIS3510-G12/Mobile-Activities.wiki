@@ -94,7 +94,7 @@ The **ExplorAndes** app is designed to provide an intuitive and visually appeali
 - Locations are categorized into **buildings, favorite places, and recommendations** for better organization.  
 
 ### Interactive Map for Campus Navigation  
-- Users can view locations in **satellite or standard mode**.  
+- Users can view locations in the **interactive map**.  
 - Directions are provided with **distance and estimated time** to reach a destination.  
 
 ### Personalized Experience  
