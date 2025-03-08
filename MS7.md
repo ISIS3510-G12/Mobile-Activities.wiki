@@ -11,13 +11,13 @@ Smart features help students, visitors, and faculty move around the campus effor
 | **Offline Map Access for Seamless Navigation** | Saves map data locally on the user’s device for offline access. Ensures users can still navigate even in low-network areas like basements. | Prevents connectivity issues from disrupting navigation. Makes the system reliable in all campus areas. |
 
 ### How CAS Features Generate Value
-CAS adapt the user experience based on location, time, behavior, and real-world conditions, providing a more intuitive and relevant experience with the app and interacting in the campus
+CAS adapt the user experience based on location, time, behavior, and real-world conditions, providing a more relevant experience with the app and interacting in the campus
 | **Feature** | **How It Helps** | **Why It’s Valuable** |
 |------------|----------------|---------------------|
 | **Location-Based Event Suggestions** | Recommends nearby events based on where the user is located. Uses heat maps to show areas where popular events are happening. | Encourages spontaneous event participation. Ensures users never miss out on local activities. |
 | **Time-Based Smart Notifications** | Adapts notification timing based on the user's schedule and engagement habits. Prevents unnecessary notifications during class hours. | Increases notification effectiveness. Reduces interruptions, improving user satisfaction. |
 | **Behavior-Based Personalized Experience** | Learns from user behavior to offer customized navigation suggestions. Creates favorite locations, making frequent searches faster and easier. | Enhances usability and convenience. Makes the app more intuitive over time. |
-| **Environmental Awareness (Weather, Night Safety, Campus Conditions)** | Provides weather alerts (e.g., rain warnings for outdoor events). Suggests safe nighttime walking paths based on security reports. | Improves student safety and preparedness. Helps users plan better based on conditions. |
+| **Environmental Awareness ** | Provides weather alerts (e.g., rain warnings for outdoor events). Suggests safe nighttime walking paths based on security reports. | Improves student safety and preparedness. Helps users plan better based on conditions. |
 | **Dynamic Accessibility Adjustments** | Updates real-time accessibility conditions (e.g., broken elevators). Provides alternative routes for disabled users. | Keeps accessibility features reliable and user-friendly. Ensures continuous adaptability to changing campus conditions. |
 
 
