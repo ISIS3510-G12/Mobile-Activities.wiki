@@ -11,7 +11,7 @@ Smart features help students, visitors, and faculty move around the campus effor
 | **Offline Map Access for Seamless Navigation** | Saves map data locally on the user’s device for offline access. Ensures users can still navigate even in low-network areas like basements. | Prevents connectivity issues from disrupting navigation. Makes the system reliable in all campus areas. |
 
 ### How CAS Features Generate Value
-CAS adapt the user experience based on location, time, behavior, and real-world conditions, providing a more intuitive and relevant experience.
+CAS adapt the user experience based on location, time, behavior, and real-world conditions, providing a more intuitive and relevant experience with the app and interacting in the campus
 | **Feature** | **How It Helps** | **Why It’s Valuable** |
 |------------|----------------|---------------------|
 | **Location-Based Event Suggestions** | Recommends nearby events based on where the user is located. Uses heat maps to show areas where popular events are happening. | Encourages spontaneous event participation. Ensures users never miss out on local activities. |
