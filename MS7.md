@@ -157,7 +157,7 @@ The home screen offers a curated selection of locations along with personalized 
 3. **Navigation**  
 Users can plot routes to their desired destinations, with step-by-step guidance for better clarity.
 
-![image](https://github.com/user-attachments/assets/d706e0df-73d1-43ed-b0ec-c84beb586905)
+![image](https://github.com/user-attachments/assets/9cb78058-a1c2-4f8c-8739-d06b890ba77a)
 
 4. **Favorites**  
 Favorite locations can be saved for quick access, with filtering options for enhanced convenience.  
@@ -167,7 +167,7 @@ Favorite locations can be saved for quick access, with filtering options for enh
 5. **Profile Management**  
 Users have the ability to update and modify their personal information with ease.
 
-![image](https://github.com/user-attachments/assets/39ef5256-4f42-447f-94de-988534a3c62b)
+![image](https://github.com/user-attachments/assets/fae86486-eb5a-426e-b444-8957f0be490c)
 
 6. **Preferences & Notifications**  
 Language preferences can be adjusted, and users can customize the types of notifications they wish to receive.  
