@@ -166,13 +166,15 @@ Users can plot routes to their desired destinations, with step-by-step guidance 
 
 | Indications | Steps Button |
 |------------|-------------|
-| ![Indications](https://github.com/user-attachments/assets/6b265a8b-c470-4e6f-882c-7b8988151b27) | ![Steps Button](https://github.com/user-attachments/assets/bf2db8ad-9cd9-4b15-bd8f-ccf5c72c8a22) |
+| ![Indications](https://github.com/user-attachments/assets/d7768fce-dc08-4839-a916-d8ba15be00b6)|![Steps Button](https://github.com/user-attachments/assets/bf2db8ad-9cd9-4b15-bd8f-ccf5c72c8a22) |
 
 
 4. **Favorites**  
 Favorite locations can be saved for quick access, with filtering options for enhanced convenience.  
 
-![image](https://github.com/user-attachments/assets/c6e73b53-2383-41ec-b438-2ef1d3db050a)
+| Favorites | Notifications | Sort & Filters |
+|-----------|--------------|----------------|
+| ![Favorites](https://github.com/user-attachments/assets/ca771b70-28b6-46a6-bf26-28ae4810fc98) | ![Notifications](https://github.com/user-attachments/assets/46846918-a843-406a-a3dc-044cf8d65c59) | ![Sort & Filters](https://github.com/user-attachments/assets/d9aa234e-989f-403d-82eb-78b600c86678) |
 
 5. **Profile Management**  
 Users have the ability to update and modify their personal information with ease.
