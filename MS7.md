@@ -164,7 +164,10 @@ The home screen offers a curated selection of locations along with personalized 
 3. **Navigation**  
 Users can plot routes to their desired destinations, with step-by-step guidance for better clarity.
 
-![image](https://github.com/user-attachments/assets/9cb78058-a1c2-4f8c-8739-d06b890ba77a)
+| Indications | Steps Button |
+|------------|-------------|
+| ![Indications](https://github.com/user-attachments/assets/6b265a8b-c470-4e6f-882c-7b8988151b27) | ![Steps Button](https://github.com/user-attachments/assets/bf2db8ad-9cd9-4b15-bd8f-ccf5c72c8a22) |
+
 
 4. **Favorites**  
 Favorite locations can be saved for quick access, with filtering options for enhanced convenience.  
