@@ -81,7 +81,36 @@ The **ExplorAndes** app is designed to provide an intuitive and visually appeali
 
 ### Navigational Patterns  
 
+The app follows an **intuitive bottom navigation bar layout**, ensuring that users can easily switch between core sections.  
 
+## Primary Navigation (Bottom Navigation Bar)  
+- **Home:** Default landing page, featuring search and recommended places.  
+- **Favorites:** Quick access to saved locations.  
+- **Notifications:** Updates on campus events and personalized recommendations.  
+- **Profile:** User settings, language preferences, and account management.  
+
+## Secondary Navigation (Top Bar & Contextual Actions)  
+- **Back Buttons & Breadcrumbs:** Maintain user context when navigating through subpages.  
+- **Floating Action Button (FAB):** Allows quick actions, such as setting a location.  
+- **Filters & Sorting:** Enhance usability in lists (e.g., favorites).  
+
+## Navigation Flow  
+
+### From Home to Location Details  
+Users can:  
+1. Search or browse locations  
+2. Tap on a place  
+3. View details and directions  
+
+### From Profile to Settings  
+Users can:  
+1. Navigate to their profile  
+2. Access language settings, notification preferences, and sign out  
+
+### Managing Favorites  
+Users can:  
+1. Add/remove places from favorites  
+2. Apply filters to sort them  
 
 ### Mockups
 
