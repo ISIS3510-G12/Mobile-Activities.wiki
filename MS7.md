@@ -147,16 +147,19 @@ Our mockups showcase the final visual structure of our application, illustrating
 1. **Registration & Login**  
 Users can sign up or log in using their credentials or seamlessly authenticate via social media accounts.  
 
-![Splash Screen](https://github.com/user-attachments/assets/d3a5e29a-e9ad-406d-906b-552cfa414613)
-![Get Started](https://github.com/user-attachments/assets/83b0b0b9-5c61-430f-a081-a3da9fa18bd7)
-![Sign In](https://github.com/user-attachments/assets/a9b39071-ac83-49e3-8da6-9c561f5953c1)
-![Sign Up](https://github.com/user-attachments/assets/cdd344d2-5e41-41d1-8c37-7784a2ba5367)
+| Splash Screen | Get Started | Sign In | Sign Up |
+|--------------|------------|---------|--------|
+| ![Splash Screen](https://github.com/user-attachments/assets/d3a5e29a-e9ad-406d-906b-552cfa414613) | ![Get Started](https://github.com/user-attachments/assets/83b0b0b9-5c61-430f-a081-a3da9fa18bd7) | ![Sign In](https://github.com/user-attachments/assets/a9b39071-ac83-49e3-8da6-9c561f5953c1) | ![Sign Up](https://github.com/user-attachments/assets/cdd344d2-5e41-41d1-8c37-7784a2ba5367) |
 
 
 2. **Home**  
 The home screen offers a curated selection of locations along with personalized recommendations.
 
-![image](https://github.com/user-attachments/assets/f4c9553e-1906-445a-ab91-488d99f0f0d3)
+| Home | See all | Card |
+|------|--------|------|
+| ![Home](https://github.com/user-attachments/assets/ca6f994e-6bdf-415f-a010-4ce6dc9b1b91) | ![See all](https://github.com/user-attachments/assets/4cc0cf6b-c603-4de0-bb67-d23e3c3bcdfa) | ![Card](https://github.com/user-attachments/assets/6cc0383d-2be0-471d-89ca-9d6504926a92) |
+
+
 
 3. **Navigation**  
 Users can plot routes to their desired destinations, with step-by-step guidance for better clarity.
