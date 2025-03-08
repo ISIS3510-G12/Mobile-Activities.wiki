@@ -140,15 +140,33 @@ Our mockups showcase the final visual structure of our application, illustrating
 - A cohesive use of our color palette and typography to maintain consistency.
 - These mockups serve as a detailed representation of the user experience before moving into the final development phase.
 
+1. **Registration & Login**  
+Users can sign up or log in using their credentials or seamlessly authenticate via social media accounts.  
+
 ![image](https://github.com/user-attachments/assets/72dc6ee3-fa64-411d-bf46-eb0aed0c5901)
+
+2. **Home**  
+The home screen offers a curated selection of locations along with personalized recommendations.
 
 ![image](https://github.com/user-attachments/assets/f4c9553e-1906-445a-ab91-488d99f0f0d3)
 
+3. **Navigation**  
+Users can plot routes to their desired destinations, with step-by-step guidance for better clarity.
+
 ![image](https://github.com/user-attachments/assets/d706e0df-73d1-43ed-b0ec-c84beb586905)
+
+4. **Favorites**  
+Favorite locations can be saved for quick access, with filtering options for enhanced convenience.  
 
 ![image](https://github.com/user-attachments/assets/c6e73b53-2383-41ec-b438-2ef1d3db050a)
 
+5. **Profile Management**  
+Users have the ability to update and modify their personal information with ease.
+
 ![image](https://github.com/user-attachments/assets/39ef5256-4f42-447f-94de-988534a3c62b)
+
+6. **Preferences & Notifications**  
+Language preferences can be adjusted, and users can customize the types of notifications they wish to receive.  
 
 ![image](https://github.com/user-attachments/assets/2e7c9a88-a9ce-4b1f-a4dd-39a51f9f6eb5)
 
