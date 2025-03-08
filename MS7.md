@@ -34,7 +34,7 @@ The color palette chosen for ExplorAndes uses dark and vibrant tones to create a
 
 - Dark Purple as a complementary color for buttons and interactive elements.
 
-![image](https://github.com/user-attachments/assets/26f38942-eda0-4658-80f8-3c914c4acf56)
+![Color Palettes](https://github.com/user-attachments/assets/61b53830-5701-4321-a0e9-09231d93d445)
 
 These colors reinforce the visual identity of the app and enhance the user experience by providing a clear and modern interface.
  
@@ -46,7 +46,7 @@ Two primary font types have been used to maintain consistency and readability:
 
 - Inter (Regular): Used in descriptive texts and the app’s body to ensure comfortable and clear reading.
 
-![image](https://github.com/user-attachments/assets/2e63c3b6-74a6-4bba-90bd-8733248df1b1)
+![Fonts](https://github.com/user-attachments/assets/c962006b-89c2-44fe-9a0c-f2cdd056131e)
 
 This combination of fonts balances aesthetics and functionality, ensuring a visually pleasant experience for users.
 
