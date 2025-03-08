@@ -1,6 +1,6 @@
 ## 1. Value Proposition Enhancement 
 ### How Smart Features Generate Value
-Smart features use  to help students, visitors, and faculty move around the campus effortlessly while staying informed about key events and locations.
+Smart features help students, visitors, and faculty move around the campus effortlessly while staying informed about key events and locations.
 | **Feature** | **How It Helps** | **Why It’s Valuable** |
 |------------|----------------|---------------------|
 | **Real-Time Navigation & Smart GPS Routing** | Guides users with step-by-step directions to classrooms, libraries, and facilities. Provides live updates on construction detours or blocked pathways. Suggests alternative routes based on time of day and foot traffic. | Reduces stress and delays for new students and visitors. Helps users arrive on time with the most efficient path available. Enhances campus accessibility for differently-abled students. |
