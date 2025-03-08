@@ -1,5 +1,15 @@
 ## 1. Value Proposition Enhancement 
 ### How Smart Features Generate Value
+Smart features use data analytics, AI-driven processing, and automation to help students, visitors, and faculty move around the campus effortlessly while staying informed about key events and locations.
+| **Feature** | **How It Helps** | **Why It’s Valuable** |
+|------------|----------------|---------------------|
+| **Real-Time Navigation & Smart GPS Routing** | Guides users with step-by-step directions to classrooms, libraries, and facilities. Provides live updates on construction detours or blocked pathways. Suggests alternative routes based on time of day and foot traffic. | Reduces stress and delays for new students and visitors. Helps users arrive on time with the most efficient path available. Enhances campus accessibility for differently-abled students. |
+| **Personalized Event Recommendations & Smart Notifications** | Suggests relevant campus events based on academic interests and location. Sends timely notifications to remind students about events they signed up for. Uses AI-based filtering to prevent spammy or irrelevant notifications. | Helps students discover opportunities that align with their interests. Increases event attendance by ensuring students never miss what matters. Reduces notification overload, improving the overall user experience. |
+| **Smart Crowd Monitoring & Route Optimization** | Monitors real-time student movement to detect high-traffic areas. Suggests less crowded paths during peak hours. Helps users avoid delays in congested hallways, cafeterias, or study areas. | Saves time by helping students move efficiently through campus. Reduces overcrowding, improving safety and comfort. Helps administrators make data-driven decisions on space usage. |
+| **AR & QR Code-Based Historical Site Exploration** | Users can scan QR codes on historical landmarks to unlock videos, stories, and images. AR technology overlays past versions of buildings on-screen. Creates self-guided campus tours, making exploration more engaging. | Makes history fun and interactive for students and visitors. Preserves campus heritage, reinforcing university identity. Encourages self-paced learning, integrating technology with education. |
+| **Accessibility-Focused Smart Navigation** | Prioritizes ramp-friendly and elevator-accessible routes for students with mobility needs. Detects out-of-service elevators and suggests alternative paths. Customizes routes for users based on their specific mobility requirements. | Ensures that everyone, regardless of mobility limitations, can navigate the campus independently. Improves accessibility compliance, making the university more inclusive. Reduces frustration for disabled students, allowing them to plan their routes efficiently. |
+| **Offline Map Access for Seamless Navigation** | Saves map data locally on the user’s device for offline access. Ensures users can still navigate even in low-network areas like basements. | Prevents connectivity issues from disrupting navigation. Makes the system reliable in all campus areas. |
+
 ### How CAS Features Generate Value
 
 ## 2. UI/UX Design Implementation
