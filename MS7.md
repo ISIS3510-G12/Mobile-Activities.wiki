@@ -53,7 +53,31 @@ The use of realistic images helps improve immersion and facilitates location ide
 
 ### UI Prototype  
 
+The **ExplorAndes** app is designed to provide an intuitive and visually appealing experience for campus navigation. The UI follows a **modern, clean, and accessible design**, ensuring a seamless experience for students and visitors.  
 
+## Design Principles & Visual Identity  
+
+- **Color Scheme:** A combination of dark blue, magenta, and white, creating a vibrant yet professional aesthetic.  
+- **Typography:** Uses **Inter & Blazeface**, ensuring readability and a modern feel.  
+- **Imagery & Icons:** High-quality images and icons enhance navigation and content discovery.  
+
+## Key UI Features  
+
+### Engaging Onboarding & Authentication  
+- A visually appealing **splash screen** introduces the app’s purpose.  
+- **Login & Sign-up screens** provide multiple authentication options (email, social login).  
+
+### Intelligent Search & Categorization  
+- A **prominent search bar** allows users to quickly find buildings, places, and events.  
+- Locations are categorized into **buildings, favorite places, and recommendations** for better organization.  
+
+### Interactive Map for Campus Navigation  
+- Users can view locations in **satellite or standard mode**.  
+- Directions are provided with **distance and estimated time** to reach a destination.  
+
+### Personalized Experience  
+- Users can **save favorite locations** for quick access.  
+- Profile management includes **language selection, notifications, and account settings**. 
 
 ### Navigational Patterns  
 
