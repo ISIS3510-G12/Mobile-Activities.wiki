@@ -172,9 +172,9 @@ Users can plot routes to their desired destinations, with step-by-step guidance 
 4. **Favorites**  
 Favorite locations can be saved for quick access, with filtering options for enhanced convenience.  
 
-| Favorites | Notifications | Sort & Filters |
-|-----------|--------------|----------------|
-| ![Favorites](https://github.com/user-attachments/assets/ca771b70-28b6-46a6-bf26-28ae4810fc98) | ![Notifications](https://github.com/user-attachments/assets/46846918-a843-406a-a3dc-044cf8d65c59) | ![Sort & Filters](https://github.com/user-attachments/assets/d9aa234e-989f-403d-82eb-78b600c86678) |
+| Favorites | Sort & Filters | Notifications |
+|-----------|----------------|--------------|
+| ![Favorites](https://github.com/user-attachments/assets/ca771b70-28b6-46a6-bf26-28ae4810fc98) | ![Sort & Filters](https://github.com/user-attachments/assets/d9aa234e-989f-403d-82eb-78b600c86678) | ![Notifications](https://github.com/user-attachments/assets/46846918-a843-406a-a3dc-044cf8d65c59) |
 
 5. **Profile Management**  
 Users have the ability to update and modify their personal information with ease.
