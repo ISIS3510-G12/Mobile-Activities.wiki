@@ -60,7 +60,7 @@ The MVVM architectural pattern is fundamental for structuring applications by cl
 * **Importance:**  
   ✨ **Separation of Concerns:** By focusing solely on presentation, the View allows the business logic and data handling to be managed by other layers, facilitating maintainability and scalability.
 
-[[File:https://github.com/user-attachments/assets/a122672d-daed-4a4d-b4c9-b0d9c39d1c05]]  
+![image](https://github.com/user-attachments/assets/a122672d-daed-4a4d-b4c9-b0d9c39d1c05)  
 ''Diagram source: Adapted from the official Flutter documentation.''
 
 ### 2. 🤖 ViewModel 
@@ -71,7 +71,7 @@ The MVVM architectural pattern is fundamental for structuring applications by cl
 * **Importance:**  
   ⚖️ **State Management and Presentation Logic:** Centralizes the logic related to the UI, keeping the View free of complex code and facilitating unit testing.
 
-[[File:https://github.com/user-attachments/assets/36f5f129-a7da-45ad-bea2-f8aad24f8024]]  
+![image](https://github.com/user-attachments/assets/36f5f129-a7da-45ad-bea2-f8aad24f8024)  
 ''Diagram source: Adapted from the official Flutter documentation.''
 
 ### 3. 💰 Model
@@ -83,7 +83,7 @@ The MVVM architectural pattern is fundamental for structuring applications by cl
 * **Importance:**  
   ♻️ **Abstraction of Data Access:** Repositories allow changing the data source without affecting the rest of the application, promoting a more flexible and adaptable design.
 
-[[File:https://github.com/user-attachments/assets/ddbfa75b-53ed-4e68-acf2-ea5a2bc91dd6]]  
+![image](https://github.com/user-attachments/assets/ddbfa75b-53ed-4e68-acf2-ea5a2bc91dd6)  
 ''Diagram source: Adapted from the official Flutter documentation.''
 
 ## 📚 Repositories 
@@ -96,7 +96,7 @@ Repositories serve as the primary source of data for the application. They are r
 * 🔄 **Data Updates:** Handle data refresh and synchronization based on new information or user actions.
 * 📊 **Service Polling:** Periodically query services to obtain updated data.
 
-[[File:https://github.com/user-attachments/assets/6682adac-fe4e-45a8-8d5d-4483bad8816e]]  
+![image](https://github.com/user-attachments/assets/6682adac-fe4e-45a8-8d5d-4483bad8816e)  
 ''Diagram source: Adapted from the official Flutter documentation.''
 
 ## 🛠️ Services 
@@ -107,7 +107,7 @@ Services reside in the lowest layer of the architecture and encapsulate API endp
 * **📝 REST Endpoints:** Web services providing data in JSON format, among others.
 * **📂 Local Files:** File systems or local databases.
 
-[[File:https://github.com/user-attachments/assets/e632b905-7311-4483-91ec-dff18c62835d]]  
+![image](https://github.com/user-attachments/assets/e632b905-7311-4483-91ec-dff18c62835d)  
 ''Diagram source: Adapted from the official Flutter documentation.''
 
 ## ⚖️ Dependency Injection (DI) 
@@ -117,8 +117,9 @@ Dependency Injection is a design pattern that externalizes the creation and prov
 * 🛠️ **Loose Coupling:** Components do not create their own dependencies, making them less dependent on specific implementations. This allows modifying or replacing individual parts of the system without impacting others.
 * ⚙️ **Enhanced Testability:** Injecting dependencies externally makes it easier to replace real dependencies with mocks or stubs during testing, improving unit test efficiency.
 
-[[File:https://github.com/user-attachments/assets/2096b7b7-c821-4f3c-9fb9-9c91667d764d]]  
-''Diagram source: Adapted from Moh Asif, Medium – "Dependency Injection in Flutter" ([[Read article](https://medium.com/@moh.asif/scaling-the-flutter-verse-dependency-injection-in-flutter-16ac576ba1f1)](https://medium.com/@moh.asif/scaling-the-flutter-verse-dependency-injection-in-flutter-16ac576ba1f1))''
+![image](https://github.com/user-attachments/assets/2096b7b7-c821-4f3c-9fb9-9c91667d764d)   
+''Diagram source: Adapted from Moh Asif, Medium – "Dependency Injection in Flutter"
+([Read article](https://medium.com/@moh.asif/scaling-the-flutter-verse-dependency-injection-in-flutter-16ac576ba1f1))
 
 # 📃 List of Implemented Features (IF) 
 * Enumeration of all features developed in this sprint.
