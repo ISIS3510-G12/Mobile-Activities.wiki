@@ -2,19 +2,19 @@
 
 During this sprint, we implemented the following Business Questions (BQs), categorized by type:
 
-## 🔹 Type 2 - Direct User Experience Improvement
+## Type 2 - Direct User Experience Improvement
 
 - **📅 What are the most consulted university events within the application?**
 - **📉 Which types of events (academic, cultural, sports, social) have the lowest attendance rates?**
 - **📍 Which campus locations are searched for most frequently in the navigation feature?**
 
-🔹 *Objective*: Improve the user experience by identifying the most relevant events and optimizing the navigation feature based on user searches. Understanding these patterns enables us to enhance event visibility, refine event recommendations, and improve campus wayfinding efficiency.
+*Objective*: Improve the user experience by identifying the most relevant events and optimizing the navigation feature based on user searches. Understanding these patterns enables us to enhance event visibility, refine event recommendations, and improve campus wayfinding efficiency.
 
-## 🔹 Type 3 - Features Analysis
+## Type 3 - Features Analysis
 
 - **📊 Which campus zones exhibit the highest engagement with specific application features (e.g., navigation, event calendar), and how do usage patterns differ across these zones?**
 
-🔹 *Objective*: Analyze how different application features are used across campus zones to determine which functionalities provide the most value. This analysis allows us to pinpoint underutilized features that may require optimization, simplification, or removal, leading to a more efficient and intuitive system.
+*Objective*: Analyze how different application features are used across campus zones to determine which functionalities provide the most value. This analysis allows us to pinpoint underutilized features that may require optimization, simplification, or removal, leading to a more efficient and intuitive system.
 
 ---
 
