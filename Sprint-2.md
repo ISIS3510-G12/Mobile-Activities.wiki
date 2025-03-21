@@ -77,6 +77,8 @@ This provides a user-friendly interface where users can explore the results and 
 
 ## 🖼️ Diagram of the pipeline.
 
+![image](https://github.com/user-attachments/assets/3a53d2e8-a50f-4bd6-881c-84a4a3ce9c25)
+
 # 🏢 Architectural Design (AD) 
 
 ## 🌐 MVVM (Model-View-ViewModel) Pattern 
