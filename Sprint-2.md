@@ -61,7 +61,7 @@ The MVVM architectural pattern is fundamental for structuring applications by cl
   ✨ **Separation of Concerns:** By focusing solely on presentation, the View allows the business logic and data handling to be managed by other layers, facilitating maintainability and scalability.
 
 ![image](https://github.com/user-attachments/assets/a122672d-daed-4a4d-b4c9-b0d9c39d1c05)  
-''Diagram source: Adapted from the official Flutter documentation.''
+_Diagram source: Adapted from the official Flutter documentation._
 
 ### 2. 🤖 ViewModel 
 * **Role:**  
@@ -72,7 +72,7 @@ The MVVM architectural pattern is fundamental for structuring applications by cl
   ⚖️ **State Management and Presentation Logic:** Centralizes the logic related to the UI, keeping the View free of complex code and facilitating unit testing.
 
 ![image](https://github.com/user-attachments/assets/36f5f129-a7da-45ad-bea2-f8aad24f8024)  
-''Diagram source: Adapted from the official Flutter documentation.''
+_Diagram source: Adapted from the official Flutter documentation._
 
 ### 3. 💰 Model
 * **Role:**  
@@ -84,7 +84,7 @@ The MVVM architectural pattern is fundamental for structuring applications by cl
   ♻️ **Abstraction of Data Access:** Repositories allow changing the data source without affecting the rest of the application, promoting a more flexible and adaptable design.
 
 ![image](https://github.com/user-attachments/assets/ddbfa75b-53ed-4e68-acf2-ea5a2bc91dd6)  
-''Diagram source: Adapted from the official Flutter documentation.''
+_Diagram source: Adapted from the official Flutter documentation._
 
 ## 📚 Repositories 
 Repositories serve as the primary source of data for the application. They are responsible for retrieving information from services and transforming it into domain models that ViewModels can easily consume.
@@ -97,7 +97,7 @@ Repositories serve as the primary source of data for the application. They are r
 * 📊 **Service Polling:** Periodically query services to obtain updated data.
 
 ![image](https://github.com/user-attachments/assets/6682adac-fe4e-45a8-8d5d-4483bad8816e)  
-''Diagram source: Adapted from the official Flutter documentation.''
+_Diagram source: Adapted from the official Flutter documentation._
 
 ## 🛠️ Services 
 Services reside in the lowest layer of the architecture and encapsulate API endpoints. They expose asynchronous response objects such as Future and Stream and are stateless classes.
@@ -108,7 +108,7 @@ Services reside in the lowest layer of the architecture and encapsulate API endp
 * **📂 Local Files:** File systems or local databases.
 
 ![image](https://github.com/user-attachments/assets/e632b905-7311-4483-91ec-dff18c62835d)  
-''Diagram source: Adapted from the official Flutter documentation.''
+_Diagram source: Adapted from the official Flutter documentation._
 
 ## ⚖️ Dependency Injection (DI) 
 Dependency Injection is a design pattern that externalizes the creation and provisioning of an object’s dependencies, shifting the responsibility from the component itself to an external mechanism.
@@ -118,7 +118,7 @@ Dependency Injection is a design pattern that externalizes the creation and prov
 * ⚙️ **Enhanced Testability:** Injecting dependencies externally makes it easier to replace real dependencies with mocks or stubs during testing, improving unit test efficiency.
 
 ![image](https://github.com/user-attachments/assets/2096b7b7-c821-4f3c-9fb9-9c91667d764d)   
-''Diagram source: Adapted from Moh Asif, Medium – "Dependency Injection in Flutter"
+_Diagram source: Adapted from Moh Asif, Medium – "Dependency Injection in Flutter"_
 ([Read article](https://medium.com/@moh.asif/scaling-the-flutter-verse-dependency-injection-in-flutter-16ac576ba1f1))
 
 # 📃 List of Implemented Features (IF) 
