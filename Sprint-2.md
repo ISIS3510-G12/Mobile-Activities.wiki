@@ -89,7 +89,7 @@ _Diagram source: Adapted from the official Flutter documentation._
 ## 📚 Repositories 
 Repositories serve as the primary source of data for the application. They are responsible for retrieving information from services and transforming it into domain models that ViewModels can easily consume.
 
-'''Key Responsibilities:'''
+Key Responsibilities:
 * 🔄 **Caching:** Manage logic to temporarily store data, enhancing performance and enabling offline access.
 * ⚠️ **Error Handling:** Implement strategies to capture and manage exceptions during data retrieval or processing.
 * ⏳ **Retry Logic:** Define mechanisms to retry failed operations, ensuring application resilience against temporary failures.
@@ -102,7 +102,7 @@ _Diagram source: Adapted from the official Flutter documentation._
 ## 🛠️ Services 
 Services reside in the lowest layer of the architecture and encapsulate API endpoints. They expose asynchronous response objects such as Future and Stream and are stateless classes.
 
-'''Examples of Data Sources a Service Might Encapsulate:'''
+Examples of Data Sources a Service Might Encapsulate:
 * **🌐 Underlying Platforms:** APIs specific to iOS, Android, or other platforms.
 * **📝 REST Endpoints:** Web services providing data in JSON format, among others.
 * **📂 Local Files:** File systems or local databases.
@@ -113,7 +113,7 @@ _Diagram source: Adapted from the official Flutter documentation._
 ## ⚖️ Dependency Injection (DI) 
 Dependency Injection is a design pattern that externalizes the creation and provisioning of an object’s dependencies, shifting the responsibility from the component itself to an external mechanism.
 
-'''Benefits:'''
+Benefits:
 * 🛠️ **Loose Coupling:** Components do not create their own dependencies, making them less dependent on specific implementations. This allows modifying or replacing individual parts of the system without impacting others.
 * ⚙️ **Enhanced Testability:** Injecting dependencies externally makes it easier to replace real dependencies with mocks or stubs during testing, improving unit test efficiency.
 
