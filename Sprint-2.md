@@ -8,40 +8,41 @@ During this sprint, we implemented the following Business Questions (BQs), categ
 - **📉 Which types of events (academic, cultural, sports, social) have the lowest attendance rates?**
 - **📍 Which campus locations are searched for most frequently in the navigation feature?**
 
-🔹 *Objective*: Enhance the user experience by identifying the most relevant events and optimizing the navigation feature based on user searches.
+🔹 *Objective*: Improve the user experience by identifying the most relevant events and optimizing the navigation feature based on user searches. Understanding these patterns enables us to enhance event visibility, refine event recommendations, and improve campus wayfinding efficiency.
 
 ## 🔹 Type 3 - Features Analysis
 
 - **📊 Which campus zones exhibit the highest engagement with specific application features (e.g., navigation, event calendar), and how do usage patterns differ across these zones?**
 
-🔹 *Objective*: Analyze how different application features are used in various campus zones to determine which features are most valuable to users and identify underutilized functionalities that may need improvement, replacement, or removal to enhance system efficiency.
+🔹 *Objective*: Analyze how different application features are used across campus zones to determine which functionalities provide the most value. This analysis allows us to pinpoint underutilized features that may require optimization, simplification, or removal, leading to a more efficient and intuitive system.
 
 ---
 
 # 🎯 Justification for Business Questions and Implemented Screens
 
-The development of this application addresses the need to provide an **interactive map** that facilitates navigation within the university campus. The implementation of these business questions is directly related to **optimizing the user experience**, as they help identify usage patterns and specific needs of students and visitors.
+The selection of these business questions aligns with the application's core purpose: providing an **interactive map** that enhances navigation and event accessibility within the university. By implementing these BQs, we ensure that the application effectively meets users' needs through **data-driven improvements in usability and feature optimization**.
 
-The screens designed and implemented in this version reflect the most relevant functionalities of the system, addressing key aspects such as:
+The developed screens in this sprint reflect essential functionalities that enhance both usability and overall campus experience. These include:
 
-## 🏫 Facilitating Mobility Within the Campus
+## 🏛️ Facilitating Mobility Within the Campus
 
-- 🗺️ **Navigation and Directions Screen**: Allows users to find the best route to a destination within the university.
-- 📌 **Identification of frequently visited locations**: Enables improvements in signage and accessibility.
+- 🎨 **Navigation and Directions Screen**: Enables users to find the most efficient routes to their destinations within the university, reducing navigation time and improving accessibility.
+- 📌 **Identification of frequently visited locations**: Helps refine campus signage and accessibility features based on user search trends.
 
-## 🎨 User Experience Optimization
+## 🌟 Enhancing User Experience
 
-- 🏠 **Home Screen**: Provides quick access to buildings, events, and key services on campus.
-- 📊 **Metrics based on BQs**: Questions such as “Which are the most searched locations?” or “Which campus zones have the highest interaction with certain features?” help improve the interface and prioritize relevant information.
+- 🏠 **Home Screen**: Designed to provide easy access to critical campus locations, university events, and essential services.
+- 📊 **Data-driven UI Improvements**: By addressing questions such as “Which locations are most frequently searched?” or “Which campus zones experience the highest interaction with certain features?”, the interface adapts dynamically to prioritize relevant content.
 
-## 📈 Analysis of Key Feature Usage
+## 📈 Analyzing Key Feature Usage
 
-- 📍 **Monitoring interactions with functionalities such as the map, step-by-step navigation, and event consultation.**
-- 🔧 **Interface improvements**: Insights gained help make the application more intuitive and efficient.
-- 🔄 **Data-driven decisions**: Determine which functionalities are essential and which may need adjustments, removal, or enhancements to optimize performance and user satisfaction.
+- 📍  Tracking interactions with functionalities such as campus navigation, step-by-step guidance, and event consultation.
+- 🛠️ **Enhancing Interface Usability**: Insights from feature usage patterns enable optimizations that make the application more intuitive and user-friendly.
+- 🔄 **Data-Driven Decision Making**: Evaluating which functionalities are essential, and which require improvement, helps refine the app to maximize student engagement and satisfaction.
 
 ---
+The **selected Business Questions** ensure that the implemented features are not only **relevant** but also contribute to **continuous application improvements**. By focusing on event engagement, campus mobility, and feature usability, we create a more **intuitive and valuable tool** for students and visitors. This iterative approach allows us to refine the user experience progressively, ensuring the app evolves based on actual usage data and user needs. 
 
-The **selected Business Questions** align with the main objectives of the application, ensuring that the implemented functionalities are not only **relevant** but also drive **continuous improvements in usability and user experience within the campus**. 🚀
+
 
 
