@@ -44,8 +44,38 @@ The developed screens in this sprint reflect essential functionalities that enha
 The **selected Business Questions** ensure that the implemented features are not only **relevant** but also contribute to **continuous application improvements**. By focusing on event engagement, campus mobility, and feature usability, we create a more **intuitive and valuable tool** for students and visitors. This iterative approach allows us to refine the user experience progressively, ensuring the app evolves based on actual usage data and user needs. 
 
 # 📊 Analytics Pipeline (AP) 
-* 📝 Description of the analytics pipeline design.
-* 🖼️ Diagram of the pipeline.
+
+## 📝 Description of the analytics pipeline design.
+
+This pipeline extracts, processes, and analyzes data from Supabase to generate insights, which are displayed in a Streamlit dashboard. Below is a step-by-step breakdown of the pipeline's workflow:
+
+**1. Data Extraction (Supabase - data_pipeline.py)**
+
+The pipeline begins by extracting raw data from a PostgreSQL database (Supabase). This extraction process ensures that the latest data is fetched, providing up-to-date insights for the analysis. The extraction includes retrieving all relevant data that will be processed in later steps
+
+The extraction ensures that the latest data is retrieved each time the pipeline runs
+
+**2. Data Transformation (data_pipeline.py)**
+
+Once the raw data is extracted, the pipeline moves on to the data transformation phase. During this step, the data undergoes the following processes:
+
+* Cleaning any irrelevant or missing data is removed or handled.
+* Data is enhanced by adding calculated fields or combining multiple data sources.
+* Data is grouped and summarized to facilitate analysis.
+
+The transformed data is then prepared for further analysis and visualization.
+
+**3. Data Load (data_pipeline.py - data/.csv)**
+
+After the data has been processed and transformed, the final insights are saved into CSV files. These CSV files are stored in the /data/ directory, ready to be consumed by the visualization tool. The data is stored in a format optimized for easy access and integration with the dashboard. Each question is answered in a csv file
+
+**4. Data Visualization (dashboard.py)**
+
+The last step of the pipeline is data visualization. Using Streamlit, the processed and transformed data is loaded into the dashboard. Here, charts and metrics are displayed to showcase the insights from the data.
+
+This provides a user-friendly interface where users can explore the results and derive actionable insights
+
+## 🖼️ Diagram of the pipeline.
 
 # 🏢 Architectural Design (AD) 
 
