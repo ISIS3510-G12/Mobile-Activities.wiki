@@ -1,0 +1,1 @@
+1. Business questions (BQs). List all the business questions that you will implement in this sprin, with their respective type (and rationale if necessary).
