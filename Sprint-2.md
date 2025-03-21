@@ -43,6 +43,10 @@ The developed screens in this sprint reflect essential functionalities that enha
 ---
 The **selected Business Questions** ensure that the implemented features are not only **relevant** but also contribute to **continuous application improvements**. By focusing on event engagement, campus mobility, and feature usability, we create a more **intuitive and valuable tool** for students and visitors. This iterative approach allows us to refine the user experience progressively, ensuring the app evolves based on actual usage data and user needs. 
 
+# 📊 Analytics Pipeline (AP) 
+* 📝 Description of the analytics pipeline design.
+* 🖼️ Diagram of the pipeline.
+
 
 
 
