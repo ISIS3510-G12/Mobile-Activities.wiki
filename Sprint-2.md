@@ -154,8 +154,9 @@ _Diagram source: Adapted from Moh Asif, Medium – "Dependency Injection in Flut
 ([Read article](https://medium.com/@moh.asif/scaling-the-flutter-verse-dependency-injection-in-flutter-16ac576ba1f1))
 
 # 📃 List of Implemented Features (IF) 
-* Enumeration of all features developed in this sprint.
 
+- Use of Sensor
+We implemented GPS location in the Flutter application, which helps the user navigate the map.
 
-
+![Imagen de WhatsApp 2025-03-21 a las 18 53 55_26785b01](https://github.com/user-attachments/assets/b8221706-126e-4ec2-9d22-dcc31bbbea1e)
 
