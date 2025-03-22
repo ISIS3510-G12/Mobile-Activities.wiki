@@ -160,3 +160,10 @@ We implemented GPS location in the Flutter application, which helps the user nav
 
 ![Imagen de WhatsApp 2025-03-21 a las 18 53 55_26785b01](https://github.com/user-attachments/assets/b8221706-126e-4ec2-9d22-dcc31bbbea1e)
 
+### Functionality that answers Type 2 questions  
+
+We answered the question: **Which campus locations are searched for most frequently in the navigation feature?"**  
+
+![Search Frequency](https://github.com/user-attachments/assets/c23d0748-c2e4-4b1e-9b60-a72fe7fb2a61)  
+
+*The image displays a data visualization highlighting the most frequently searched locations on campus, providing insights into user navigation patterns.*
