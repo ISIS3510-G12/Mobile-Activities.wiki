@@ -194,4 +194,4 @@ The external service we use is our backend, which consists of SQL tables in Supa
 
 ![image](https://github.com/user-attachments/assets/9acba29f-7ce5-46f6-81d7-f4b27bc4ef3c)
 
-For backend access, please contact **[jd.riosn1@uniandes.edu.co](mailto:jd.riosn1@uniandes.edu.co)**.
+# For backend access, please contact **[jd.riosn1@uniandes.edu.co](mailto:jd.riosn1@uniandes.edu.co)**.
