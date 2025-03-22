@@ -196,6 +196,6 @@ The external service we use is our backend, which consists of SQL tables in Supa
 
 # For backend access, please contact **[jd.riosn1@uniandes.edu.co](mailto:jd.riosn1@uniandes.edu.co)**.
 
-# Ethics component
+# Ethics components
 
-[Ethics component](https://youtu.be/e0YC5XZlSCk)
+[Ethics components](https://youtu.be/e0YC5XZlSCk)
