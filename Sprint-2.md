@@ -1,7 +1,7 @@
 ### Repositories  
 
 - **Application Repository:** [Dart-G12](https://github.com/ISIS3510-G12/Dart-G12.git)](https://github.com/ISIS3510-G12/Dart-G12.git)  
-- **[Analytics](https://github.com/ISIS3510-G12/Analytics.git) Pipeline Repository:** [Analytics](https://github.com/ISIS3510-G12/Analytics.git)
+- **Analytics Pipeline Repository:** [Analytics](https://github.com/ISIS3510-G12/Analytics.git)
 
 # 📌 Business Questions (BQs) Implemented in This Sprint
 
