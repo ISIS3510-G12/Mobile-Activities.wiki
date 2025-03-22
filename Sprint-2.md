@@ -167,3 +167,12 @@ We answered the question: **Which campus locations are searched for most frequen
 ![Search Frequency](https://github.com/user-attachments/assets/c23d0748-c2e4-4b1e-9b60-a72fe7fb2a61)  
 
 *The image displays a data visualization highlighting the most frequently searched locations on campus, providing insights into user navigation patterns.*
+
+Context-Aware Functionality 
+Our application prioritizes nearby locations based on the user's current GPS position. For example, when displaying campus buildings, the closest ones appear first, ensuring a more relevant and efficient navigation experience.
+
+![Imagen de WhatsApp 2025-03-21 a las 19 03 19_033284f2](https://github.com/user-attachments/assets/64e68f6b-d0a7-40d2-ad3e-cdf9fed57aa8)
+
+Smart Feature 
+User Authentication 
+Use of External Services 
