@@ -177,7 +177,7 @@ Our application prioritizes nearby locations based on the user's current GPS pos
 
 We optimize the user experience by displaying a more detailed path, making navigation clearer and more intuitive.  
 
-![Navigation Route](sandbox:/mnt/data/Imagen de WhatsApp 2025-03-21 a las 19.09.51_0cb02459.jpg)  
+![Imagen de WhatsApp 2025-03-21 a las 19 09 51_0cb02459](https://github.com/user-attachments/assets/b5849195-2856-44f1-8dfe-923c90e53606)
 
 
 ### User Authentication 
