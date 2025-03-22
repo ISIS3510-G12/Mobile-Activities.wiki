@@ -168,11 +168,30 @@ We answered the question: **Which campus locations are searched for most frequen
 
 *The image displays a data visualization highlighting the most frequently searched locations on campus, providing insights into user navigation patterns.*
 
-Context-Aware Functionality 
+### Context-Aware Functionality 
 Our application prioritizes nearby locations based on the user's current GPS position. For example, when displaying campus buildings, the closest ones appear first, ensuring a more relevant and efficient navigation experience.
 
 ![Imagen de WhatsApp 2025-03-21 a las 19 03 19_033284f2](https://github.com/user-attachments/assets/64e68f6b-d0a7-40d2-ad3e-cdf9fed57aa8)
 
-Smart Feature 
-User Authentication 
-Use of External Services 
+### Smart Feature  
+
+We optimize the user experience by displaying a more detailed path, making navigation clearer and more intuitive.  
+
+![Navigation Route](sandbox:/mnt/data/Imagen de WhatsApp 2025-03-21 a las 19.09.51_0cb02459.jpg)  
+
+
+### User Authentication 
+
+This section displays the user login and registration process in the application.
+
+![Imagen de WhatsApp 2025-03-21 a las 19 14 30_b9ecf511](https://github.com/user-attachments/assets/e6f5c265-7ca8-4e80-933d-90c4ea418130)
+![Imagen de WhatsApp 2025-03-21 a las 19 15 58_1b00aa15](https://github.com/user-attachments/assets/08423f40-2692-4640-89e1-65de22cff625)
+![Imagen de WhatsApp 2025-03-21 a las 19 15 58_012cd8bd](https://github.com/user-attachments/assets/f12af5b4-1c6c-486c-80ff-e8c93b932128)
+
+### Use of External Services 
+
+The external service we use is our backend, which consists of SQL tables in Supabase. These tables store and manage data, such as events and user locations, allowing for efficient data management and analysis.
+
+![image](https://github.com/user-attachments/assets/9acba29f-7ce5-46f6-81d7-f4b27bc4ef3c)
+
+For backend access, please contact **[jd.riosn1@uniandes.edu.co](mailto:jd.riosn1@uniandes.edu.co)**.
