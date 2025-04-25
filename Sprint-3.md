@@ -1,27 +1,27 @@
-# 📌 Business Questions (BQs) for Sprint 3
-
----
-
 # 🎯 Sprint 3 Implemented Features (IF)
 
 ---
 
-# 🌐 Connectivity Strategy for Sprint 3
+# 📌 Business Questions (BQs) for Sprint 3
+
+---
+
+# 🌐 Eventual Connectivity Strategies
 
 
 ---
 
-# 💾 Local Storage Strategy for Sprint 3
+# 💾 Local Storage Strategy
 
 
 ---
 
-# 🧵 Multi-Threading Strategy for Sprint 3
+# 🧵 Multi-Threading Strategy
 
 
 ---
 
-# ⚡ Caching Strategy for Sprint 3
+# ⚡ Caching Strategy
 
 
 ---
