@@ -22,19 +22,20 @@
 
 # 🌐 Eventual Connectivity Strategies
 
-## EC-1 - Name
+## EC-1 - Cache then Network
 
 | **Attribute**                 | **Details** |
-|-------------------------------|-------------|
-| **Title/ID**                  | EC-1 Name |
-| **Event Description**         | Lorem       |
-| **System Response**           | Lorem       |
-| **Possible Antipatterns**     | Lorem       |
-| **Caching and Retrieving Strategy** | Lorem       |
-| **Storage Type**              | Lorem       |
-| **Stored Data Type**          | Lorem       |
+|------------------------------|-------------|
+| **Title/ID**                 | EC-1 Cache then Network |
+| **Event Description**        | User requests data (e.g. libraries, buildings, events). The app returns locally cached results immediately while a background fetch to Supabase refreshes the data |
+| **System Response**          | Returns a cached JSON dataset from `SharedPreferences` instantly. Then asynchronously queries the Supabase backend. When the response arrives, it parses the result, updates the cache, and optionally notifies listeners |
+| **Possible Antipatterns**    | - **Stale UI**: UI shows outdated data unless re-fetched or re-rendered.<br>- **Silent failures**: Background fetch might fail without notifying the UI.<br>- **Blank image fallback**: Since images are stored as network URLs (not embedded or local files), if the image is missing or unreachable, a blank or broken image may display |
+| **Caching and Retrieving Strategy** | Cache then Network (*stale-while-revalidate*):<br>1. Attempt to read cached data from `SharedPreferences` using a unique key.<br>2. Return parsed list of maps immediately.<br>3. Trigger background fetch from Supabase.<br>4. Parse and re-save fresh data into cache for future sessions |
+| **Storage Type**             | SharedPreferences: Lightweight key-value store on device. Used to persist JSON-encoded data as a String under a unique key |
+| **Stored Data Type**         | List<Map<String, dynamic>> stored as a JSON string. Each map corresponds to a row returned from Supabase, preserving original fields (e.g., name, id, block, etc.) |
 
-*Justification*: Lorem
+
+*Justification*: This strategy is optimized for perceived performance. Users see results instantly, even if stale. It reduces loading spinners and improves UX, especially in poor network conditions. Background revalidation ensures eventual consistency without blocking UI. This fits well for datasets that don't require immediate real-time accuracy (e.g., locations, laboratories)
 
 
 ---
