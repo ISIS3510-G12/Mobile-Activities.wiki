@@ -22,6 +22,20 @@
 
 # 🌐 Eventual Connectivity Strategies
 
+## EC-1 - Name
+
+| **Attribute**                 | **Details** |
+|-------------------------------|-------------|
+| **Title/ID**                  | EC-1 Name |
+| **Event Description**         | Lorem       |
+| **System Response**           | Lorem       |
+| **Possible Antipatterns**     | Lorem       |
+| **Caching and Retrieving Strategy** | Lorem       |
+| **Storage Type**              | Lorem       |
+| **Stored Data Type**          | Lorem       |
+
+*Justification*: Lorem
+
 
 ---
 
