@@ -137,6 +137,9 @@ Regarding efficiency, this solution significantly reduces mobile data consumptio
 # Link to repository and APK
 
 [ExplorAndes Repository](https://github.com/ISIS3510-G12/Dart-G12)
+
+[Distribution link](https://appdistribution.firebase.dev/i/7860ce09a3ca13ca)
+
 ---
 
 # Contribution Report
