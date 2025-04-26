@@ -162,7 +162,7 @@ Regarding efficiency, this solution significantly reduces mobile data consumptio
 
 # Laura Carretero's Contributions:
 
-## Strategies
+- **Strategies**
   - Local Storage with SharedPreferences
   - Image Caching  
   - Multithreading  
