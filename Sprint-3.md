@@ -120,3 +120,20 @@ Regarding efficiency, this solution significantly reduces mobile data consumptio
 ---
 
 # Ethics Component
+
+---
+
+
+---
+
+## 🧠 Contribution Report
+
+> **Note:** This project was developed through a strong collaborative effort.  
+> All team members were involved in building the core components, ensuring consistency and cohesion throughout the implementation.  
+> While specific areas had designated leads, every contribution was collectively reviewed, tested, and refined.  
+>  
+> This approach allowed us to maintain a unified vision and high-quality output across the board.
+
+Laura Carretero's Contributions:
+
+Juan Rios's Contributions:
