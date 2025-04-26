@@ -62,6 +62,25 @@ This feature allows users to save and remove their favorite items (such as build
 
 # 💾 Local Storage Strategy
 
+In our application, we implemented a local storage service using SharedPreferences as the primary solution for managing structured data. This approach allows us to keep information available even in offline situations, significantly improving the user experience.
+
+Key features of the implementation:
+
+**Structured storage:**
+
+* We use a JSON serialization system to store lists of complex data.
+
+* Each set of information is stored under a uniquely identifiable key.
+
+* The structure allows data to be retrieved in its original format.
+
+**Design advantages:**
+
+* Simple and consistent interface for all persistence operations.
+
+* Complete decoupling between the storage layer and the rest of the application.
+
+This implementation with SharedPreferences guarantees reliable data persistence, keeping it available not only between application sessions but even after device restarts, ensuring that information is always accessible when needed. The system offers high performance in read and write operations, with optimized JSON serialization and deserialization processes that allow for rapid data access in most usage scenarios.
 
 ---
 
@@ -72,6 +91,13 @@ This feature allows users to save and remove their favorite items (such as build
 
 # ⚡ Caching Strategy
 
+In our project, we implemented CachedNetworkImage to manage the image cache because it is ideal for an application with a high visual content. This technical solution offers advantages that improve the end-user experience.
+
+The main benefit lies in optimized performance. By storing images locally after their initial download, we eliminate wait times on subsequent visits to the same content. This is especially important when users repeatedly consult information about laboratories, classrooms, and campus spaces, allowing for fluid and instant navigation.
+
+Connectivity management is another key advantage. In environments with congested networks or areas of irregular coverage, the cache guarantees continuous access to visual content even during connection interruptions. Users can continue to view images of physical spaces without depending on a stable connection at all times.
+
+Regarding efficiency, this solution significantly reduces mobile data consumption by avoiding redundant downloads of the same visual material. Furthermore, the implementation requires minimal configuration while providing automatic mechanisms to manage storage space, deleting old content when necessary but preserving the most relevant images.
 
 ---
 
