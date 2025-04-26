@@ -215,4 +215,23 @@ Regarding efficiency, this solution significantly reduces mobile data consumptio
 - Implement BQ type 3: What features do users interact with the most in the last month?
 
 
+# Samuel Hernandez's Contributions:
+
+- Card Details
+
+- View All Items
+
+- Record ethics video
+
+- Log for the BQ
+
+- Filter by Name
+
+- Implement BQ type 2: Which types of events (academic, cultural, sports, social) have the lowest attendance rates?
+
+- Implement BQ type 2: What time of day do users most frequently check university events?
+
+
+
+
 
