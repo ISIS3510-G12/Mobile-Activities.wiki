@@ -1,5 +1,25 @@
 # 🎯 Sprint 3 Implemented Features (IF)
 
+## New features for Sprint 3
+
+### Filter by Name in See All View
+
+This feature allows users to filter the list of items in the "See All" screen based on a search query for the name field. When users type in the search box, the items are filtered in real-time, showing only those whose name or title matches the query
+
+<div style="display: flex;">
+  <img src="https://github.com/user-attachments/assets/74a74bd7-dace-4002-b9b8-812893dd558a" alt="Imagen 1" width="300" />
+  <img src="https://github.com/user-attachments/assets/01ef70aa-8b4f-4df5-bc73-a3af2a2fcb2a" alt="Imagen 2" width="300" />
+</div>
+
+### Save and Remove Favorites
+
+This feature allows users to save and remove their favorite items (such as buildings) within the application. Users can mark an item as a favorite by tapping the heart icon, which is reflected immediately in the UI. Conversely, users can also remove an item from their favorites by tapping the heart icon again
+
+<div style="display: flex;">
+  <img src="https://github.com/user-attachments/assets/b892ed0f-1948-4e14-ab74-4c171b80a27b" alt="Imagen 1" width="300" />
+  <img src="https://github.com/user-attachments/assets/d0da873e-c608-4975-9043-d442253af722" alt="Imagen 2" width="300" />
+</div>
+
 ---
 
 # 📌 Business Questions (BQs) for Sprint 3
