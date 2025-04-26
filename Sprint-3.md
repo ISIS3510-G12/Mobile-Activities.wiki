@@ -182,11 +182,17 @@ Regarding efficiency, this solution significantly reduces mobile data consumptio
 
 - Welcome View
 
-- Functionality that answers Type 2 questions
-
 - Context-Aware Functionality
 
 - Smart Feature
+
+- Record ethics video
+
+- Design database structure
+
+- Design application repositories structure  
+
+- Implement BQ type 2: What are the most consulted university events within the application?
 
 # Juan Rios's Contributions:
 
@@ -214,8 +220,11 @@ Regarding efficiency, this solution significantly reduces mobile data consumptio
 
 - Smart Feature
 
+- Record ethics video
 
+- Build graph and implement Dijkstra's algorithm
 
+- Implement BQ type 2: Which campus locations are searched for most frequently in the navigation feature?
 
 
 
