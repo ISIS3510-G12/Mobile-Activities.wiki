@@ -152,7 +152,7 @@ Regarding efficiency, this solution significantly reduces mobile data consumptio
 
 ---
 
-## 🧠 Contribution Report
+# Contribution Report
 
 > **Note:** This project was developed through a strong collaborative effort.  
 > All team members were involved in building the core components, ensuring consistency and cohesion throughout the implementation.  
