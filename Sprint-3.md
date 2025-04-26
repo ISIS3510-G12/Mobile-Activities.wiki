@@ -27,9 +27,8 @@
 | Welcome Screen        | Introductory landing page that greets users and provides a smooth transition into the main application experience.                                     |
 | Introduction Page     | Onboarding tutorial that highlights core app features and instructs new users on how to navigate campus using the application.                         |
 | Filter by Name   | Allows filtering the list of items based on a search query for the name field. When users type in the search box, the items are filtered in real-time, showing only those whose name or title matches the query                         
-|
 | Save Favorites     | Allows to save and remove their favorite items (such as buildings) within the application                   
-|
+
 
 ---
 
