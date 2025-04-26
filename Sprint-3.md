@@ -134,6 +134,6 @@ Regarding efficiency, this solution significantly reduces mobile data consumptio
 >  
 > This approach allowed us to maintain a unified vision and high-quality output across the board.
 
-Laura Carretero's Contributions:
+# Laura Carretero's Contributions:
 
-Juan Rios's Contributions:
+# Juan Rios's Contributions:
