@@ -179,6 +179,8 @@ Regarding efficiency, this solution significantly reduces mobile data consumptio
 
 - Implement BQ type 2: What are the most consulted university events within the application?
 
+- Implement BQ type 1: How many unique users started the app each week?
+
 # Juan Rios's Contributions:
 
 - **Strategies**
@@ -211,7 +213,7 @@ Regarding efficiency, this solution significantly reduces mobile data consumptio
 
 - Implement BQ type 2: Which campus locations are searched for most frequently in the navigation feature?
 
-
+- Implement BQ type 3: What features do users interact with the most in the last month?
 
 
 
