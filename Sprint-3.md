@@ -1,6 +1,32 @@
 # 🎯 Sprint 3 Implemented Features (IF)
 
-## New features for Sprint 3
+## Features for Sprint 2
+
+| Feature                                      | Description                                                                                                                                       |
+|----------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Use of Sensor**                            | Integrates GPS location sensing into the app for real-time map navigation and routing.                                                             |
+| **Type 2 Analytics**                         | Answers “Which campus locations are searched most often?” with a visual report to guide UI prioritization.                                         |
+| **Context-Aware Functionality**               | Ranks nearby campus buildings by proximity using the user’s current GPS coordinates.                                                              |
+| **Smart Feature**                            | University Advisor Bot: conversational assistant that answers campus questions, suggests courses and events, and guides through university services. |
+| **User Authentication**                      | Secure login & registration flows with form validation and session management via Supabase.                                                       |
+| **Use of External Services**                 | Supabase backend integration managing SQL tables for events, user locations and analytics.                                                         |
+
+## Visual Features Implemented
+
+| Feature               | Description                                                                                                                                         |
+|-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
+| Card Details           | Displays comprehensive information about campus entities (buildings, events, labs, etc.) in a concise card layout for quick reference.               |
+| Edit Profile          | Enables users to update personal information, profile picture, and account settings through a user-friendly form interface.                            |
+| Home Page             | Central dashboard showcasing featured campus locations, upcoming events, and shortcuts to key services for fast access.                               |
+| Sign-In Page          | Secure authentication screen where users enter credentials to gain access to personalized app features.                                               |
+| Interactive Map       | Google Maps–based graph view that plots campus landmarks and routes, providing real-time navigation and pathfinding between points of interest.        |
+| Notifications Center  | Calendar-style overview of user-saved events, organized by date to ensure important activities and reminders are always visible.                      |
+| Profile View          | Summary page for account management, displaying user details, preferences, activity history, and quick links to profile-related settings.             |
+| User Registration     | Guided sign-up flow that collects essential user data, verifies credentials, and creates a new account in the system.                                  |
+| View All Items        | Aggregated list of every event, lab session, and resource stored in the database, allowing users to browse and filter all available campus offerings. |
+| Welcome Screen        | Introductory landing page that greets users and provides a smooth transition into the main application experience.                                     |
+| Introduction Page     | Onboarding tutorial that highlights core app features and instructs new users on how to navigate campus using the application.                         |
+
 
 ### Filter by Name in See All View
 
@@ -136,4 +162,22 @@ Regarding efficiency, this solution significantly reduces mobile data consumptio
 
 # Laura Carretero's Contributions:
 
+* Local Storage with SharedPreferences
+* Image Caching
+* Multithreading
+
+
+
+
 # Juan Rios's Contributions:
+
+
+
+
+
+
+
+
+
+
+
