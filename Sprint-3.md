@@ -131,9 +131,12 @@ Regarding efficiency, this solution significantly reduces mobile data consumptio
 
 # Ethics Component
 
+[ Ethics component-G12](https://www.youtube.com/watch?v=h3HwE8Xpog4&ab_channel=JuanDavidRios)
+
 ---
 # Link to repository and APK
 
+[ExplorAndes Repository](https://github.com/ISIS3510-G12/Dart-G12)
 ---
 
 # Contribution Report
