@@ -22,7 +22,7 @@
 | Interactive Map       | Google Maps–based graph view that plots campus landmarks and routes, providing real-time navigation and pathfinding between points of interest.        |
 | Notifications Center  | Calendar-style overview of user-saved events, organized by date to ensure important activities and reminders are always visible.                      |
 | Profile View          | Summary page for account management, displaying user details, preferences, activity history, and quick links to profile-related settings.             |
-| User Registration     | Guided sign-up flow that collects essential user data, verifies credentials, and creates a new account in the system.                                  |
+| User Authentication    | Guided sign-up flow that collects essential user data, verifies credentials, and creates a new account in the system.                                  |
 | View All Items        | Aggregated list of every event, lab session, and resource stored in the database, allowing users to browse and filter all available campus offerings. |
 | Welcome Screen        | Introductory landing page that greets users and provides a smooth transition into the main application experience.                                     |
 | Introduction Page     | Onboarding tutorial that highlights core app features and instructs new users on how to navigate campus using the application.                         |
@@ -163,18 +163,56 @@ Regarding efficiency, this solution significantly reduces mobile data consumptio
 # Laura Carretero's Contributions:
 
 ## Strategies
+  - Local Storage with SharedPreferences
+  - Image Caching  
+  - Multithreading  
+  - Connectivity Utilities  
 
-- Local Storage with SharedPreferences
-- Image Caching  
-- Multithreading  
-- Connectivity Utilities  
+- Card Details
 
+- Edit Profile
 
+- Home Page
+
+- Profile view 
+
+- User Authentication
+
+- View All Items
+
+- Welcome View
+
+- Functionality that answers Type 2 questions
+
+- Context-Aware Functionality
+
+- Smart Feature
 
 # Juan Rios's Contributions:
 
+- **Strategies**
+  - Local Storage with SharedPreferences
+  - Image Caching  
+  - Multithreading  
+  - Connectivity Utilities  
 
+- Card Details
 
+- Home Page
+
+- Profile view 
+
+- View All Items
+
+- Notification Center
+
+- Interactive map
+
+- Use of Sensor
+
+- Context-Aware Functionality 
+
+- Smart Feature
 
 
 
