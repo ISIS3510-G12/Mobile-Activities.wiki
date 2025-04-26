@@ -148,7 +148,7 @@ Regarding efficiency, this solution significantly reduces mobile data consumptio
 # Ethics Component
 
 ---
-
+# Link to repository and APK
 
 ---
 
