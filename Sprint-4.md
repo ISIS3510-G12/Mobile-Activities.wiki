@@ -146,7 +146,30 @@ The layout overflow issue was resolved, and the view now renders completely with
 
 # 🌐 Eventual Connectivity – Sprint 4 Features
 
-Lorem
+## EC-1 - Cache then Network 
+
+Attribute | Details
+-- | --
+Title/ID | EC-1 Cache then Network
+Event Description | The user requests data (e.g., libraries, buildings, events). The app immediately returns cached results while performing a background fetch to Supabase to refresh the data
+System Response | Instantly returns cached JSON data from SharedPreferences. Then it asynchronously fetches from Supabase. Once the response is received, it updates the cache and optionally notifies any UI listeners
+Possible Antipatterns | - Stale UI: The interface might show outdated data.- Silent failures: The background fetch might fail without notifying the user.- Broken images: Image URLs may no longer be valid, leading to blank or broken image displays
+Caching and Retrieving Strategy | Cache then Network (stale-while-revalidate):1. Attempt to read from SharedPreferences using a unique key.2. Return the parsed list of maps immediately.3. Trigger a background fetch to Supabase.4. If successful, update the cache and optionally refresh the UI
+Storage Type | SharedPreferences (local key-value storage)
+Stored Data Type | List<Map<String, dynamic>> stored as a JSON string. Each map corresponds to a row from Supabase
+Use Case | Ideal for subsequent app sessions. Ensures quick UI response even if data might be slightly outdated
+
+## EC-2 - Network First 
+Attribute | Details
+-- | --
+Title/ID | EC-2 Network First (Cold Start)
+Event Description | The user opens the app for the first time, or no cache is present. The app fetches data directly from Supabase to ensure freshness
+System Response | Checks for existing cache in SharedPreferences. If none is found, it performs a network request to Supabase. On success, it stores the data and updates the UI. On failure, it displays an empty view or error message
+Possible Antipatterns | - Slow initial load: Users may see loading spinners during the first request.- No fallback: If there's no network, nothing can be displayed.- Poor offline experience: No asset fallback or default data provided
+Caching and Retrieving Strategy | Network First:1. Check for existing cache.2. If none, perform a fetch from Supabase.3. If successful, save to SharedPreferences and update the UI.4. If it fails, show an error or empty state
+Storage Type | SharedPreferences (used after initial network fetch)
+Stored Data Type | List<Map<String, dynamic>> as a JSON string
+Use Case | Ideal for first-time app launches or when guaranteed up-to-date data is required
 
 ---
 
