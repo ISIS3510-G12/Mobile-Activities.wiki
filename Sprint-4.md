@@ -175,12 +175,7 @@ Use Case | Ideal for first-time app launches or when guaranteed up-to-date data 
 
 # 💾 Local Storage Strategy – Sprint 4
 
-Perfecto, aquí tienes el párrafo ajustado: sin mencionar directamente en qué se implementó cada tecnología, pero destacando por qué fueron elegidas y cómo benefician al proyecto:
-
----
-
 We selected SharedPreferences, SQLite, and Hive as part of our local storage strategy to provide a balance between performance, flexibility, and data integrity. SharedPreferences offers a lightweight solution ideal for storing small, structured datasets that need to be accessed quickly, especially during app startup or in offline conditions. Hive brings high-speed data access and is well-suited for handling structured but schema-flexible content, making it perfect for scenarios that demand quick read/write cycles and efficient state persistence. SQLite, on the other hand, provides robust support for relational data and complex queries, which is essential when working with structured records, logs, or data models that benefit from indexing and transactional consistency. Together, these technologies allow for fast access to frequently used data, seamless user experiences during connectivity changes, and the ability to handle both simple preferences and more sophisticated datasets within the same architecture.
-
 
 ---
 
