@@ -80,13 +80,11 @@ Using **Flutter DevTools**, several frames were identified with a `Build` time e
 
 ![Imagen de WhatsApp 2025-05-22 a las 21 21 02_11040c5a](https://github.com/user-attachments/assets/f588d404-7153-4596-8584-7554df57c349)
 
----
-
 ### 🔧 Optimization Implementation
 
 The following commit includes all changes made to optimize the performance:
 
-🔗 [Commit](https://github.com/ISIS3510-G12/Dart-G12/commit/3564e83a435115a5d8f5c2ed633ec6013c82371c)](https://github.com/ISIS3510-G12/Dart-G12/commit/3564e83a435115a5d8f5c2ed633ec6013c82371c)
+🔗 [[Commit](https://github.com/ISIS3510-G12/Dart-G12/commit/3564e83a435115a5d8f5c2ed633ec6013c82371c)](https://github.com/ISIS3510-G12/Dart-G12/commit/3564e83a435115a5d8f5c2ed633ec6013c82371c)
 
 Key improvements included:
 
@@ -95,8 +93,6 @@ Key improvements included:
 * ✅ **Improving `OvalsPainterHome`**: This custom painter was simplified to minimize heavy calculations and avoid unnecessary paint operations. Local caching and simpler canvas logic were implemented.
 
 * ✅ **Refactoring `MainScreen`**: The widget tree was reorganized to avoid excessive rebuilds. *Widget hoisting* was applied so that widgets unaffected by state changes do not get rebuilt on each render.
-
----
 
 ### 🧪 Post-Optimization Evaluation
 
@@ -107,6 +103,45 @@ Furthermore, subsequent operations, such as drawing PlaceCards and running Ovals
 ![Imagen de WhatsApp 2025-05-22 a las 21 35 11_a2befc6c](https://github.com/user-attachments/assets/1dae80ac-bd7f-4e14-8031-65dc9f9bd2f0)
 
 ---
+
+## RegisterPage View
+
+Micro-optimizations were applied to improve the performance of the **RegisterPage** view. Initial profiling analysis indicated layout overflow issues and unnecessary widget rebuilds that negatively impacted rendering performance and responsiveness.
+
+### 🧪 Initial Performance Evaluation
+
+Using **Flutter DevTools**, a `RenderFlex overflow` warning was detected in the widget tree. This issue caused visual layout bugs and inefficient layout computation. The inspector showed a bottom overflow of **5.3 pixels**, meaning the content exceeded the available viewport height, triggering a layout pass failure.
+
+Additionally, several `Text`, `SizedBox`, and `Padding` widgets were not optimized for rebuilds, and some widgets missed `const` declarations, contributing to inefficient UI performance.
+
+📷 **Initial profiling screenshot**:
+![Imagen de WhatsApp 2025-05-22 a las 21 43 30_dc3cf451](https://github.com/user-attachments/assets/b1f4abba-45ee-4242-9539-05ab1408388e)
+
+### 🔧 Optimization Implementation
+
+The following commit includes all the changes made to optimize the performance:
+
+🔗 [[Commit](https://github.com/ISIS3510-G12/Dart-G12/commit/11ffdf71e2e86a378eddbc826721d19d36c565d0)](https://github.com/ISIS3510-G12/Dart-G12/commit/11ffdf71e2e86a378eddbc826721d19d36c565d0)
+
+Key improvements included:
+
+✅ **Resolved RenderFlex overflow**: Reorganized the layout by embedding the `Column` inside a `SingleChildScrollView` to ensure all children fit inside the screen without overflowing vertically.
+
+✅ **Const optimization**: Converted multiple static widgets (like `Text("Create Your Account")`) to `const`, ensuring they are not rebuilt unnecessarily on each render.
+
+✅ **Padding simplification**: Merged redundant `Padding` and `Container` usage, streamlining the widget tree and reducing layout computation time.
+
+✅ **Improved widget tree structure**: Extracted subcomponents that rely on the `RegisterViewModel` into separate widgets to avoid full rebuilds when only a small part of the state changes.
+
+### 🧪 Post-Optimization Evaluation
+
+After applying the optimizations, a second round of profiling was conducted using Flutter DevTools.
+
+The layout overflow issue was resolved, and the view now renders completely within bounds. The widget tree became shallower and more efficient. Build times per frame were reduced, and no frames exceeded the 16.6 ms threshold during scrolling or text input.
+
+📷 **Post-optimization screenshot**:
+
+![Imagen de WhatsApp 2025-05-22 a las 21 45 07_458c4c46](https://github.com/user-attachments/assets/8390822b-d16d-4b31-b9de-f9ef8bac6a74)
 
 
 # 🌐 Eventual Connectivity – Sprint 4 Features
