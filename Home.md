@@ -19,3 +19,5 @@ This wiki references evidence of the team's weekly work.
 ## [MS10](https://github.com/ISIS3510-G12/Mobile-Activities/wiki/MS10)
 
 # [Sprint 3](https://github.com/ISIS3510-G12/Mobile-Activities/wiki/Sprint-3)
+
+# [Sprint 4](https://github.com/ISIS3510-G12/Mobile-Activities/wiki/Sprint-4)
