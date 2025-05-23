@@ -47,18 +47,18 @@ Lorem
 
 # 🎯 Implemented Features (IF) – Global Overview
 
+| **Feature** | **Description** |
+|-------------|-----------------|
+| ![Imagen de WhatsApp 2025-05-23 a las 17 12 23_92a3e8e8](https://github.com/user-attachments/assets/75c05efb-2938-4516-a349-7e191d3f5dbb) | New screen showcasing all services offered by the university within the campus, organized for easy navigation. Data is locally stored using `SharedPreferences`, and information from Supabase is fetched using multithreading to avoid blocking the main UI thread. Images are cached to allow fast loading and offline access. |
+| ![Imagen de WhatsApp 2025-05-23 a las 17 12 23_ea3315f5](https://github.com/user-attachments/assets/a30b26cd-358f-4c69-a053-c45d4639603e) | New screen displaying the university's faculties along with the corresponding departments under each one. It uses local storage (`SharedPreferences`) and fetches data from Supabase through multithreading to ensure smooth UI performance. Images are also cached for better performance and offline support. |
+| ![Imagen de WhatsApp 2025-05-23 a las 17 12 22_65c86bff](https://github.com/user-attachments/assets/6cee5811-7a99-4091-949b-00a99f4e408b) | New functionality allowing users to personalize their session by uploading and displaying a profile image of their choice. The selected image is saved locally on the device, ensuring persistence between sessions and visibility even without internet connectivity. |
 
-Feature | Descripción
--- | --
-![Imagen de WhatsApp 2025-05-23 a las 17 12 23_92a3e8e8](https://github.com/user-attachments/assets/75c05efb-2938-4516-a349-7e191d3f5dbb) | New screen showcasing all services offered by the university within the campus, organized for easy navigation.
-![Imagen de WhatsApp 2025-05-23 a las 17 12 23_ea3315f5](https://github.com/user-attachments/assets/a30b26cd-358f-4c69-a053-c45d4639603e) | New screen displaying the university's faculties along with the corresponding departments under each one.
-![Imagen de WhatsApp 2025-05-23 a las 17 12 22_65c86bff](https://github.com/user-attachments/assets/6cee5811-7a99-4091-949b-00a99f4e408b)| New functionality allowing users to personalize their session by uploading and displaying a profile image of their choice.
+**Additionally**, both the *Services* and *Faculties* features include their corresponding detail views:
 
-Additionally, both the Services and Faculties features include their corresponding detail views:
+- **Services Detail View:** When a user selects a specific service, they are taken to a dedicated screen that provides more detailed information.
+- **Faculties Detail View:** Selecting a faculty opens a detailed screen showing extended information, including the list of departments under that faculty.
 
-Services Detail View: When a user selects a specific service, they are taken to a dedicated screen that provides more detailed information.
 
-Faculties Detail View: Selecting a faculty opens a detailed screen showing extended information, including the list of departments under that faculty.
 
 ---
 
