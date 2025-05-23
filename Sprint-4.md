@@ -70,9 +70,44 @@ Lorem
 
 # 🛠️ Micro-Optimizations
 
-Lorem
+## HomeScreen View
+
+During this sprint, micro-optimizations were applied to improve the performance of the **HomeScreen View**, as performance profiling revealed noticeable UI jank (slow frames) that affected the overall app smoothness.
+
+### 🧪 Initial Performance Evaluation
+
+Using **Flutter DevTools**, several frames were identified with a `Build` time exceeding the 16.6 ms threshold required to maintain 60 FPS. One particular frame reached **25.7 ms in the Build phase** and **4.2 ms in the Raster phase**, triggering visible jank.
+
+![Imagen de WhatsApp 2025-05-22 a las 21 21 02_11040c5a](https://github.com/user-attachments/assets/f588d404-7153-4596-8584-7554df57c349)
 
 ---
+
+### 🔧 Optimization Implementation
+
+The following commit includes all changes made to optimize the performance:
+
+🔗 [Commit](https://github.com/ISIS3510-G12/Dart-G12/commit/3564e83a435115a5d8f5c2ed633ec6013c82371c)](https://github.com/ISIS3510-G12/Dart-G12/commit/3564e83a435115a5d8f5c2ed633ec6013c82371c)
+
+Key improvements included:
+
+* ✅ **Optimizing `PlaceCards`**: Removed redundant logic inside build methods, reduced unnecessary `setState()` calls, and prevented rebuilding of static widgets by using `const` constructors wherever possible.
+
+* ✅ **Improving `OvalsPainterHome`**: This custom painter was simplified to minimize heavy calculations and avoid unnecessary paint operations. Local caching and simpler canvas logic were implemented.
+
+* ✅ **Refactoring `MainScreen`**: The widget tree was reorganized to avoid excessive rebuilds. *Widget hoisting* was applied so that widgets unaffected by state changes do not get rebuilt on each render.
+
+---
+
+### 🧪 Post-Optimization Evaluation
+
+Initially, the first full build of the screen took around 25.7 ms, causing noticeable delays and fluidity issues. After optimizations, this time was reduced to 20.5 ms, showing a significant improvement.
+
+Furthermore, subsequent operations, such as drawing PlaceCards and running OvalsPainterHome, show an even more noticeable improvement in build and rendering, as they now consistently remain below the critical threshold of 16.6 ms. This ensures much smoother, jank-free performance.
+
+![Imagen de WhatsApp 2025-05-22 a las 21 35 11_a2befc6c](https://github.com/user-attachments/assets/1dae80ac-bd7f-4e14-8031-65dc9f9bd2f0)
+
+---
+
 
 # 🌐 Eventual Connectivity – Sprint 4 Features
 
