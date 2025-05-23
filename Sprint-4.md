@@ -181,14 +181,29 @@ We selected SharedPreferences, SQLite, and Hive as part of our local storage str
 
 # 🧵 Multi-Threading & Concurrency – Sprint 4
 
-Lorem
+To ensure optimal performance in mobile environments, we implement concurrency strategies that combine **Futures** for non-blocking asynchronous operations, **Isolates** for task-intensive parallel processing, and **unawaited** for background executions without affecting the main workflow. These techniques enable efficient data loads, silent updates, and handling of complex processes without compromising interface fluidity, optimizing both resource usage and the end-user experience under varying network conditions.
 
+**Future:** We use Futures to manage asynchronous operations such as API calls and local cache access. This allows the UI to remain responsive while these operations are completed in the background, preventing the app from freezing during network requests or storage reads.
+
+**Isolates:** For heavy data processing, such as parsing and transforming complex lists of locations, we employ isolates. This technique runs intensive work on a separate thread, protecting the main UI thread and preventing drops in visual performance.
+
+**unawaited:** This strategy allows us to initiate background update operations without blocking the main flow of the app. When cached data is available, we immediately display it to the user while silently triggering an update with the latest data from the server.
+
+**Future.wait:** We combine multiple asynchronous requests to execute them in parallel, significantly reducing the overall load time when we need to retrieve multiple sets of data simultaneously. This is especially useful during app startup or during full refreshes.
+
+**compute:** We use this feature to delegate processing-intensive tasks to secondary threads, keeping the user interface fluid while preparing data for display.
+
+These strategies work together to create an optimal user experience where:
+- The app responds instantly with local data when available
+- Data updates occur without interrupting user interaction
+- Complex processing does not impact visual performance
+- The app efficiently handles slow or intermittent connections
+- Device resource and battery consumption is minimized
 ---
 
 # ⚡ Caching Strategy – Sprint 4
 
-Lorem
-
+In our project, we implemented CachedNetworkImage alongside an LRU (Least Recently Used) cache strategy to optimize image handling in an application rich in visual content. This combined approach enhances performance by ensuring that frequently accessed images—such as those representing laboratories, classrooms, and other campus spaces—are stored locally and loaded instantly on repeated views. CachedNetworkImage simplifies this by automatically caching images after the first download and managing storage with minimal setup, while the LRU cache adds an extra layer of efficiency by maintaining only the most recently used and relevant images in memory. This is particularly valuable in resource-constrained environments, as it prevents memory overload and accelerates UI rendering without manual intervention. Additionally, both solutions contribute to better connectivity resilience and data efficiency: users can access previously viewed content even in low or no-network conditions, and redundant image downloads are avoided, reducing mobile data usage. Together, these caching mechanisms ensure a seamless, fluid, and reliable visual experience across the application.
 ---
 
 # Ethics Component
