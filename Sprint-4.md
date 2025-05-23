@@ -65,7 +65,31 @@ Lorem
 
 # 📌 Business Questions (BQ)
 
-Lorem
+## Sprint 2
+
+| Type | Question | Objective |
+|------|----------|-----------|
+| 2 – Direct User Experience Improvement | What are the most consulted university events within the application? | Improve user experience by identifying the most relevant events and highlighting them more effectively. |
+| 2 – Direct User Experience Improvement | Which types of events (academic, cultural, sports, social) have the lowest attendance rates? | Identify underperforming event types to optimize event offerings and increase engagement. |
+| 2 – Direct User Experience Improvement | Which campus locations are searched for most frequently in the navigation feature? | Optimize campus navigation by improving access to the most searched locations and streamlining the UI for faster discovery. |
+
+## Sprint 3
+
+| Type | Question | Objective |
+|------|----------|-----------|
+| 1 – App's Telemetry | How many unique users started the app each week? | Track weekly active users to assess retention and app growth, ensuring user engagement and stability. |
+| 2 – Direct User Experience Improvement | What time of day do users most frequently check university events? | Identify peak engagement times to improve visibility and timing of event notifications. |
+| 3 – Features Analysis | What features do users interact with the most in the last month? | Discover the most used features to inform development priorities and enhance the user experience. |
+
+
+## Sprint 4
+
+| Type | Question | Objective |
+|------|----------|-----------|
+| 2 – Direct User Experience Improvement | Which content type are searched for most frequently in the see all feature? | Identify the most sought-after content types to prioritize and improve content curation and display. |
+| 5 – (2/4): User Experience & Business Value | What are the most consulted services within the application? | Determine which services are most valuable to users to guide both UX optimization and strategic content prioritization aligned with university service goals. |
+| 3 – Features Analysis | What time of day do users most frequently calculate route between locations? | Understand usage patterns of the route feature to assess performance demand and inform decisions on interface responsiveness or suggested use times. |
+
 
 ---
 
