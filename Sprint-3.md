@@ -119,13 +119,8 @@ These strategies work together to create an optimal user experience where:
 
 # ⚡ Caching Strategy
 
-In our project, we implemented CachedNetworkImage to manage the image cache because it is ideal for an application with a high visual content. This technical solution offers advantages that improve the end-user experience.
+In our project, we implemented CachedNetworkImage alongside an LRU (Least Recently Used) cache strategy to optimize image handling in an application rich in visual content. This combined approach enhances performance by ensuring that frequently accessed images—such as those representing laboratories, classrooms, and other campus spaces—are stored locally and loaded instantly on repeated views. CachedNetworkImage simplifies this by automatically caching images after the first download and managing storage with minimal setup, while the LRU cache adds an extra layer of efficiency by maintaining only the most recently used and relevant images in memory. This is particularly valuable in resource-constrained environments, as it prevents memory overload and accelerates UI rendering without manual intervention. Additionally, both solutions contribute to better connectivity resilience and data efficiency: users can access previously viewed content even in low or no-network conditions, and redundant image downloads are avoided, reducing mobile data usage. Together, these caching mechanisms ensure a seamless, fluid, and reliable visual experience across the application.
 
-The main benefit lies in optimized performance. By storing images locally after their initial download, we eliminate wait times on subsequent visits to the same content. This is especially important when users repeatedly consult information about laboratories, classrooms, and campus spaces, allowing for fluid and instant navigation.
-
-Connectivity management is another key advantage. In environments with congested networks or areas of irregular coverage, the cache guarantees continuous access to visual content even during connection interruptions. Users can continue to view images of physical spaces without depending on a stable connection at all times.
-
-Regarding efficiency, this solution significantly reduces mobile data consumption by avoiding redundant downloads of the same visual material. Furthermore, the implementation requires minimal configuration while providing automatic mechanisms to manage storage space, deleting old content when necessary but preserving the most relevant images.
 
 ---
 
