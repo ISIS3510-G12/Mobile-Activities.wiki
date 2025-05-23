@@ -37,11 +37,13 @@
 | Faculties          | New screen displaying the university's faculties along with the corresponding departments under each one.                                           |
 | User Image Profile | New functionality allowing users to personalize their session by uploading and displaying a profile image of their choice.                         |
 
-
+---
 
 # 🌟 Value Proposition – Sprint 4
 
-Lorem
+ExplorAndes enhances the campus experience by providing a centralized mobile platform where students, visitors, and staff can effortlessly navigate university spaces and access relevant information. The app integrates a dynamic map feature that allows users to explore various campus components—such as academic buildings, libraries, service centers, and event locations—while also offering curated lists of upcoming cultural, academic, and social events. ExplorAndes ensures users can discover and access key university resources that were previously underutilized or difficult to locate.
+
+To deliver this value, ExplorAndes includes features like the “See All” section for categorized exploration, a smart event calendar, real-time route calculation, and a chatbot for on-demand assistance. Business questions implemented during development—such as identifying the most viewed services, the most searched content types, and peak times for feature usage—have guided the design toward a more personalized and efficient user experience. The proposed revenue model, which involves advertising placements for local businesses and campus departments within the app, aligns monetization with the platform’s ecosystem without compromising usability. With its focus on accessibility, interactivity, and data-driven refinement, ExplorAndes offers a powerful and scalable tool to improve campus life holistically.
 
 ---
 
