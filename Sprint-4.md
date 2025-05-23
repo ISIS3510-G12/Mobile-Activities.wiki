@@ -230,12 +230,21 @@ APK link
 
 # Laura Carretero's Contributions:
 
-- Lorem
+- Record ethics video
+- Identify and analyze micro-optimizations
+- Implement the View All Faculties feature, including integration of network caching, local storage, and multi-threading strategies
+- Implement the ability to view a faculty with its information, including integration of network caching, local storage, and multithreading strategies.
 
 # Juan Rios's Contributions:
 
-- Lorem
+- Record ethics video
+- Identify and analyze micro-optimizations
+- Implement the View All Services feature, including integration of network caching, local storage, and multi-threading strategies
+- Implement the ability to view a service with its information, including integration of network caching, local storage, and multithreading strategies.
+- Implementing user image customization.
 
 # Samuel Hernandez's Contributions:
 
-- Lorem
+- Record ethics video
+- Identify and analyze micro-optimizations
+- Implement the correct functioning of the filters
