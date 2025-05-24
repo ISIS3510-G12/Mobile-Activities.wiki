@@ -36,6 +36,7 @@
 | Services           | New screen showcasing all services offered by the university within the campus, organized for easy navigation.                                      |
 | Faculties          | New screen displaying the university's faculties along with the corresponding departments under each one.                                           |
 | User Image Profile | New functionality allowing users to personalize their session by uploading and displaying a profile image of their choice.                         |
+| Notifications for Favorite Events | New feature that schedules and displays local notifications for users’ favorite events, including reminders one day before upcoming events and immediate alerts for past events.|
 
 ---
 
