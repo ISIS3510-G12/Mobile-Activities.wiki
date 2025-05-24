@@ -273,14 +273,14 @@ In our project, we implemented CachedNetworkImage alongside an LRU (Least Recent
 
 # Ethics Component
 
-Video link
+[Ethics Component](https://youtu.be/gCshsSZSJXQ)
 
 ---
 # Link to repository and APK
 
 [ExplorAndes Repository](https://github.com/ISIS3510-G12/Dart-G12)
 
-APK link
+[App distribution](https://appdistribution.firebase.google.com/testerapps/1:461812428617:android:bf4a702ceb3ecc69f1b498/releases/1l89hfdhd9r6o?utm_source=firebase-console)
 
 ---
 
