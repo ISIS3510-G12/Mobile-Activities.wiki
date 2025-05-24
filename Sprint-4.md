@@ -170,6 +170,41 @@ The layout overflow issue was resolved, and the view now renders completely with
 
 ![Imagen de WhatsApp 2025-05-22 a las 21 45 07_458c4c46](https://github.com/user-attachments/assets/8390822b-d16d-4b31-b9de-f9ef8bac6a74)
 
+## See all  View
+
+Micro-optimizations were applied to improve the performance of the **SeeAll** search bar. Every keystroke triggered an immediate list filtering and full widget-tree rebuild. Profiling showed rapid, repeated rebuilds caused frequent UI and raster jank.
+
+### 🧪 Initial Performance Evaluation
+
+Using **Flutter DevTools**, consecutive frames with **Build > 27 ms** and **Raster > 25 ms**, producing multiple red “slow-frame” bars and an average of ~53 FPS—well below the 60 FPS target.  
+
+📷 **Initial profiling screenshot**:
+![cap1](https://github.com/user-attachments/assets/e47c4601-e1ea-4172-8f03-3fc45c11e825)
+
+### 🔧 Optimization Implementation
+
+The following commit includes all the changes made to optimize the performance:
+
+🔗 [[Commit](https://github.com/ISIS3510-G12/Dart-G12/commit/2154751a2be739af53e6b07387375c3702aa7c60)](https://github.com/ISIS3510-G12/Dart-G12/commit/2154751a2be739af53e6b07387375c3702aa7c60)
+
+Key improvements included:
+
+✅ **Debounced search**: Added a `Timer`-based debounce (`350 ms`) in `_onSearchChanged`, so filtering only occurs when the user pauses typing.
+
+✅ **Timer cleanup**: Cancelled the active timer in `dispose()` to prevent memory leaks.
+
+### 🧪 Post-Optimization Evaluation
+
+After applying the optimizations, a second round of profiling was conducted using Flutter DevTools.
+
+Jank frames dropped from dozens to a single outlier. The debounced filter eliminates unnecessary computations, reduces widget rebuilds, and restores a fluid, jank-free user experience on SeeAllScreen.
+
+📷 **Post-optimization screenshot**:
+
+![cap2](https://github.com/user-attachments/assets/9e949b2b-52b7-4218-8657-b3289ae4a202)
+
+---
+
 
 # 🌐 Eventual Connectivity – Sprint 4 Features
 
